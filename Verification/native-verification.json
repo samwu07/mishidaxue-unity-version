@@ -1,0 +1,30 @@
+{
+    "unity": "6000.3.29f1",
+    "pipeline": "UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "frames": 1152,
+    "lightmaps": 4,
+    "contacts": 2,
+    "checks": [
+        "select bag after selecting hand",
+        "first handle does not pick up bag",
+        "reject more-than-two-finger span",
+        "second handle completes pickup",
+        "two actual held bags",
+        "four physical handle constraints",
+        "held bags have actual collision contacts",
+        "finger pressure adds independent half-handle loads",
+        "rehang changes hand and preserves individual finger mounts",
+        "native delivery area completes order",
+        "thief catch feeds gameplay rewards",
+        "ordinary student accusation loses reputation",
+        "cat shoo rewards",
+        "guard cat autonomously catches a thief",
+        "opening skip hands control to timed gameplay",
+        "clue-only order has searchable app",
+        "native framebuffer is not black",
+        "recorded movement delivers the mounted order",
+        "native rain and act-three double orders",
+        "settlement shop purchase saved"
+    ]
+}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/CharacterRemaster/Scenes/ForagingHero.unity
+    guid: c145b0170769ec3449eb2736902517c2
+  - enabled: 1
+    path: Assets/Game/Scenes/ForagingUniversity.unity
+    guid: 54311d9e41f665440b599618e382e205
+  - enabled: 1
+    path: Assets/PickupDemo/Scenes/PickupDemo.unity
+    guid: 2930f3ef7b1366243ba21e2268760c67
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

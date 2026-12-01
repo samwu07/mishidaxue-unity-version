@@ -1,0 +1,20 @@
+{
+  "Hero-Unity-Review.mp4": {
+    "seconds": 13.08,
+    "frames": 314,
+    "fullDecode": true,
+    "blackSegmentsOver200ms": 0,
+    "resolution": "1600x900"
+  },
+  "Hero-Gameplay-Regression.mp4": {
+    "seconds": 48.0,
+    "frames": 1152,
+    "fullDecode": true,
+    "blackSegmentsOver200ms": 0,
+    "resolution": "1600x900"
+  },
+  "unityPackage": {
+    "assets": 59,
+    "isolatedFromGameAcceptanceCode": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "fix": "Read WASD and arrow keys directly; remove dependency on absent Horizontal/Vertical axes",
+  "nativeRegressionPassed": true,
+  "timestamp": "2026-12-01T18:37:08.9818281+08:00",
+  "inputConfigurationCheck": "PICKUP_INPUT_CONFIGURATION_OK",
+  "assemblySha256": "5B4AB3E1A65AE07A1DA14DEB38BBD3282C8B151244CFDAD8B74613084C155A06",
+  "manualScope": "Entered normal player through menu, pressed keyboard keys, checked runtime log for input-axis exceptions. Short automation key taps do not verify sustained human key hold.",
+  "nativeChecks": 19,
+  "videoSha256": "09842E2A7E24371C47CB62636D8E7725BAA66093D4F6EE1B8AAF661F3F0FA93F"
+}

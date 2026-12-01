@@ -1,0 +1,10 @@
+{
+  "method": "computer-use @oai/sky; actual Windows player GUI",
+  "passed": true,
+  "checks": [
+    "Clicked independent Demo button from current startup menu",
+    "Observed independent first-person scene without opening/phone/orders",
+    "Pressed Escape and observed cursor-release hint",
+    "Clicked return button and observed original source main menu"
+  ]
+}

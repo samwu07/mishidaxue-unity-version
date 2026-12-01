@@ -1,0 +1,7 @@
+{
+  "seconds": 48.0,
+  "resolution": "1600x900",
+  "codec": "H.264",
+  "fullDecode": true,
+  "blackSegmentsOver200ms": 0
+}

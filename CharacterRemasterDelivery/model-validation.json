@@ -1,0 +1,28 @@
+{
+    "version": "sage-campus-07",
+    "fullBodyTriangles": 75090,
+    "leftHandTriangles": 5878,
+    "rightHandTriangles": 5809,
+    "bones": 53,
+    "sharedHands": true,
+    "weightsNormalized": true,
+    "leftGrip95Stretch": 1.228237509727478,
+    "rightGrip95Stretch": 1.2188646793365479,
+    "clips": [
+        "Assets/CharacterRemaster/GeneratedV7/Body_Carry.anim",
+        "Assets/CharacterRemaster/GeneratedV7/Body_Deliver.anim",
+        "Assets/CharacterRemaster/GeneratedV7/Body_Idle.anim",
+        "Assets/CharacterRemaster/GeneratedV7/Body_Jump.anim",
+        "Assets/CharacterRemaster/GeneratedV7/Body_Reach.anim",
+        "Assets/CharacterRemaster/GeneratedV7/Body_Run.anim",
+        "Assets/CharacterRemaster/GeneratedV7/Body_Stop.anim",
+        "Assets/CharacterRemaster/GeneratedV7/Body_Turn.anim",
+        "Assets/CharacterRemaster/GeneratedV7/Body_Walk.anim",
+        "Assets/CharacterRemaster/GeneratedV7/LeftHand_Grip.anim",
+        "Assets/CharacterRemaster/GeneratedV7/LeftHand_Reach.anim",
+        "Assets/CharacterRemaster/GeneratedV7/LeftHand_Relax.anim",
+        "Assets/CharacterRemaster/GeneratedV7/RightHand_Grip.anim",
+        "Assets/CharacterRemaster/GeneratedV7/RightHand_Reach.anim",
+        "Assets/CharacterRemaster/GeneratedV7/RightHand_Relax.anim"
+    ]
+}

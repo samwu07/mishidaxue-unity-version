@@ -1,0 +1,662 @@
+difficulty 0 clue counts seed 0
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 1
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 2
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 3
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 4
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 5
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 6
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 7
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 8
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 9
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 10
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 11
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 12
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 13
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 14
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 15
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 16
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 17
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 18
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 19
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 20
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 21
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 22
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 23
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 24
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 25
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 26
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 27
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 28
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 29
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 30
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 31
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 32
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 33
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 34
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 35
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 36
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 37
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 38
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 0 clue counts seed 39
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 0
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 1
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 2
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 3
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 4
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 5
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 6
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 7
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 8
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 9
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 10
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 11
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 12
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 13
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 14
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 15
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 16
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 17
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 18
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 19
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 20
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 21
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 22
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 23
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 24
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 25
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 26
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 27
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 28
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 29
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 30
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 31
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 32
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 33
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 34
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 35
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 36
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 37
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 38
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 1 clue counts seed 39
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 0
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 1
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 2
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 3
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 4
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 5
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 6
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 7
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 8
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 9
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 10
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 11
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 12
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 13
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 14
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 15
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 16
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 17
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 18
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 19
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 20
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 21
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 22
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 23
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 24
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 25
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 26
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 27
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 28
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 29
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 30
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 31
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 32
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 33
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 34
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 35
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 36
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 37
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 38
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 2 clue counts seed 39
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 0
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 1
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 2
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 3
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 4
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 5
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 6
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 7
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 8
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 9
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 10
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 11
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 12
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 13
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 14
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 15
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 16
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 17
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 18
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 19
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 20
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 21
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 22
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 23
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 24
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 25
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 26
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 27
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 28
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 29
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 30
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 31
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 32
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 33
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 34
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 35
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 36
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 37
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 38
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+difficulty 3 clue counts seed 39
+unique complete bag tails
+kraft clue orders use a searchable app
+one bag per rack slot
+finger span <= two, same finger allowed
+one handle cannot pick up a bag
+two attached handles pick up bag
+correct delivery score, fee and +8 seconds
+delivery combo multiplier 1.25
+wrong delivery reputation and combo
+rain starts at effective second 30
+two simultaneous orders at second 60
+two-bag capacity
+return bag preserves reputation and updates slot
+thief bounty and +5 seconds
+cat shoo reward
+false accusations settle at zero reputation
+zero deliveries cannot pass
+pass requires one delivery and adds reputation bonus
+four upgrades exact prices
+upgrade cannot be bought twice
+shoes increase sprint speed 25 percent
+sprint exhausts stamina
+sprint recovery threshold 22
+save roundtrip preserves upgrades wallet and high score
+recovered bag uses a free slot when old slot has been refilled

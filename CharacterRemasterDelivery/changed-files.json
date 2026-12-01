@@ -1,0 +1,4664 @@
+[
+  {
+    "path": "Assets/Game/Scripts/RushCarry.cs",
+    "sha256": "d551eb3074c05facc32dd13bd9c80bbcdcb1eede58569ab129168df5578097ae",
+    "bytes": 10135,
+    "status": "modified"
+  },
+  {
+    "path": "Assets/Game/Scripts/RushRuntime.cs",
+    "sha256": "3a798efe9e3d89708893ae0299fafbb1ba5a2353a5a24ae7e9932fb9bab822b9",
+    "bytes": 15892,
+    "status": "modified"
+  },
+  {
+    "path": "Assets/Game/Scripts/RushUI.cs",
+    "sha256": "3456764404e0c4ba77816d4e96c7cb3f6a2649d364a79bd89be63460d5c11e17",
+    "bytes": 17972,
+    "status": "modified"
+  },
+  {
+    "path": "Packages/manifest.json",
+    "sha256": "a77d4d1a78a03f21ebe26d23619fd6ed8bbe74053cf0e591d2c8035edaea4682",
+    "bytes": 496,
+    "status": "modified"
+  },
+  {
+    "path": "Packages/packages-lock.json",
+    "sha256": "50b47ea5648beb074e1ce40a6e80e35034d02aba19d308343f43e91a006a066a",
+    "bytes": 5936,
+    "status": "modified"
+  },
+  {
+    "path": "ProjectSettings/EditorBuildSettings.asset",
+    "sha256": "931bad5a5f517ab713445f140205ac2db20b3a5d598689c371d36a98f425b65b",
+    "bytes": 306,
+    "status": "modified"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Editor.meta",
+    "sha256": "3e8cebe3eacef850d5003e609c1691fd73c8208351d0431d53ed6db909bb1cfd",
+    "bytes": 172,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated.meta",
+    "sha256": "2591a11db41706dbad71a248551d1e501e23b0acbd742a72071616892e70fd1f",
+    "bytes": 172,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2.meta",
+    "sha256": "c08eca5b9543a9af4fdb4fe92e4701e79ed0f3867f18eb0d79f45075ae747a31",
+    "bytes": 172,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3.meta",
+    "sha256": "43f600a1819819016156438a887b5044590d20f93fc2e161be767b9c5bc81857",
+    "bytes": 172,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4.meta",
+    "sha256": "72ea5ede4c9b04a751f93e749c0ab98418217d8ea051aec524d47c2e830c6e48",
+    "bytes": 172,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5.meta",
+    "sha256": "8d8b427c68acb1a8f344e538cbc8445dccd9dcb54b204fc8d80d18abdbea2359",
+    "bytes": 172,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6.meta",
+    "sha256": "cde4b2eb542d26d376a3a1bd9688f49863204905da5f6d8591c7e89ad446ccbe",
+    "bytes": 172,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7.meta",
+    "sha256": "f4d991346070ef0d07a6fab664f7da3db1c867a552a82dfbbf4e6f30dcf40605",
+    "bytes": 172,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Resources.meta",
+    "sha256": "6da2b476482aa5d2dc52b540df204645396cbbfc837d3463e903c5e48d0c3cf5",
+    "bytes": 172,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Runtime.meta",
+    "sha256": "1d9e8abcbf83e2aa68de6f525ba0d5e7c2d1dd98b9bb7854ccdbcb8abd404f67",
+    "bytes": 172,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Scenes.meta",
+    "sha256": "a37d0b4666f1439140ceed0da573d2547b24807201653b8b5dc57a71c700cb6d",
+    "bytes": 172,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Editor/HeroAuthor.cs",
+    "sha256": "5725b41c8293dcf15b0959e864365f985ccbd952a5afbb8ce7c1f461f76e0e30",
+    "bytes": 28386,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Editor/HeroAuthor.cs.meta",
+    "sha256": "c3e1a079a6163ed3780cec2c36a27638ef5d4fbc04fd2b9360a9ca8ad71ff7e0",
+    "bytes": 59,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Editor/HeroBuild.cs",
+    "sha256": "4a10a6376cbb5a67ca7eda72575554eae681558f98add29fad178f01216a190d",
+    "bytes": 8740,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Editor/HeroBuild.cs.meta",
+    "sha256": "ef25745dee1d1951fe1ef7f6e186c11a7edce1d1a958b3408b03408b2ec37b7d",
+    "bytes": 59,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Editor/OrganicMesh.cs",
+    "sha256": "df367ec9f4265b73caac45be985431fa7e62d1e0858efe069671f524cb84e932",
+    "bytes": 8601,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Editor/OrganicMesh.cs.meta",
+    "sha256": "ccad07ddbcb9d5de127575c3ecf6cefc5b7a4759c3e1c27d3e0aee4d586d001a",
+    "bytes": 59,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/BlueGreyPanels.mat",
+    "sha256": "aa8bea73ffee55a965041317683d584e0981c4171c6240028cf1810d602ab8f7",
+    "bytes": 3856,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/BlueGreyPanels.mat.meta",
+    "sha256": "8c31f381017cc34205568900163815486d2f3d307ce9cae2afb8c96c64992e98",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Carry.anim",
+    "sha256": "326ca61f49c5ae84d9c165778f7cf66f02955d9c2ffaf418ae6ae60b3bdd3027",
+    "bytes": 11832,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Carry.anim.meta",
+    "sha256": "0e15351c5afcc7b7d5ede31af6e9dd9ea899d50dd24046af2974c0bd61de1f58",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Deliver.anim",
+    "sha256": "1537ca46f27fe3fab53f89779cd4f84b13d5ae1f5edd9c331c14df13239d4bff",
+    "bytes": 12465,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Deliver.anim.meta",
+    "sha256": "6150ad1b05d1cb15f62b748630862dceb6f3a8871ef952d670037b625553b30b",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Idle.anim",
+    "sha256": "952ad2c9d8f7ecc9b9191726b4839f512f4159eae3c2af12663b6aa064950f99",
+    "bytes": 12437,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Idle.anim.meta",
+    "sha256": "76964f6bf25c1e87ab49076130f746fc60e9d9d9b522ec8c72e8014e5d0d4711",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Jump.anim",
+    "sha256": "673fa7978c5a9b7e15ce26fab0b8f989ec88c71f3bf15213ee492c0ae99e621f",
+    "bytes": 12456,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Jump.anim.meta",
+    "sha256": "461667aa23d96ddba96136b14bb2f1a13f1c849b04cdbd521fadb8c2051743bc",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Reach.anim",
+    "sha256": "db6db2c2c4636a5155712264b456fc222a0e47fdb168ac3201d251ed41b3b282",
+    "bytes": 12463,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Reach.anim.meta",
+    "sha256": "6daf8e62969d495907e45790c88a41acfbc5a6d4df94016bea4d352be5f34016",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Run.anim",
+    "sha256": "7d652415e1366c983de3908af06041d9d1a800d36b55ea97a58509c46a4c587a",
+    "bytes": 17532,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Run.anim.meta",
+    "sha256": "d1bac6eb024c5a4f437711a15a3f3470db91b7e2322c2ba580b2436ba5d5023c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Stop.anim",
+    "sha256": "33a27e0b0fbff450078d352dc3a080ea2d89894738e269993fd9c5740fbb155c",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Stop.anim.meta",
+    "sha256": "b89ec3f9093cf63377c3141f836eec2fd845c0d6279217a421280fe7d5d38851",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Turn.anim",
+    "sha256": "7a7f82ff2933bf256495046aa5781f192a5dabbc710dab8099a22b82a613ca21",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Turn.anim.meta",
+    "sha256": "ac7fcd674ea0f17a875e076f1d089e5d2881af9970cf4b230f99b2b751d6e9c1",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Walk.anim",
+    "sha256": "9b95d8b5f601e81ed9e28149f79c7963a3a203b3fa9543ee81272c2c798f3146",
+    "bytes": 17513,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Body_Walk.anim.meta",
+    "sha256": "2c0a7d79d3b96a7c8f6ecb3c46495670c0bdd3b51d754b9d94f9dd46e0efc91d",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Brows_And_Smile.asset",
+    "sha256": "f09e0214b13aaab7de7dcb636aa39cb6d1f298857070a0432afd664acd2bebb7",
+    "bytes": 49910,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Brows_And_Smile.asset.meta",
+    "sha256": "bb7f2901cc86525e0e5d27882aebcc5ba734182c8d2babcbd6ab33dfb39fa845",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/CargoPants_Continuous_Hips_And_Knees.asset",
+    "sha256": "969edfe494decff9fc7e0114523a0ac2aa007b88c7e32f709700f7fbca3c121d",
+    "bytes": 6122313,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/CargoPants_Continuous_Hips_And_Knees.asset.meta",
+    "sha256": "9b984702898110c659972cf68ca049ba795b35bd991a63f8296d0bf63fbb5857",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/CargoPocket_Flaps.asset",
+    "sha256": "279d969dcfa5621c6ddd99e4a0ae7b97a81f20cef2041717630f4f54b3f9ca57",
+    "bytes": 3184496,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/CargoPocket_Flaps.asset.meta",
+    "sha256": "069a2c7a34e600cf043d26785e4d47d2c09e91a2b7483932a476e700a1be6c32",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/ChalkSneaker.mat",
+    "sha256": "f9d7c9145015adc6ef1ed1debab4768a387fa179f0720b4baf2abb17afdae0d2",
+    "bytes": 3859,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/ChalkSneaker.mat.meta",
+    "sha256": "5e90b6c04c34c39ce1c9109fe4d9cf0c7589e426bb1508cd9acf3e6d952706a7",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/EyeCream.mat",
+    "sha256": "e1c324eb2825ba5764213be2499a243ea703795334d31188afb44ff067863ac5",
+    "bytes": 3853,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/EyeCream.mat.meta",
+    "sha256": "a637ad76a0fbee814ac5771ab9a5e65319e45e88a7a71d56748f66db81f07dc3",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Eyes.asset",
+    "sha256": "b1b4ee156b4d737fe58342e5b9c8d93048e4a11509f9324249a46c3f40d5c1e0",
+    "bytes": 216118,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Eyes.asset.meta",
+    "sha256": "7320f584ed5367c09f41d4a207e1e3cfc454a299736e4af527360cc802bfbeac",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/EyeSurface.asset",
+    "sha256": "c2a8ad4b34acc21f21e4f6f203c799b8b95ed375b2f3c211c4cc8e79d7197dac",
+    "bytes": 409231,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/EyeSurface.asset.meta",
+    "sha256": "afbba2e3f536f732143df49aea8ad574fc957a3339b95b8062321269355e1ba5",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Face_Neck_Ears_Continuous.asset",
+    "sha256": "2390b165da840778249bac9d678aae5752532100b433bda39982326bcf77f9ec",
+    "bytes": 4749053,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Face_Neck_Ears_Continuous.asset.meta",
+    "sha256": "17ba59d36495d479a7b7851b2b4f68c585f9c1b4dd8eefcd015b003bd4e4ec36",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Hair_Swept_Clumps.asset",
+    "sha256": "30b7a08c48d277faf7c3ae908b87865619382d01eda9d59db288b2299e1f552e",
+    "bytes": 2332127,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Hair_Swept_Clumps.asset.meta",
+    "sha256": "a9d10741ba4bdf359cb81f37c3cf2f027689bbb3c12e7266342d9e02efea9448",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/HeroFPLeftArm.prefab",
+    "sha256": "b799619d96e61cc081426d98b2084326c2e5b6e739e86bf0049923f563d70398",
+    "bytes": 35239,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/HeroFPLeftArm.prefab.meta",
+    "sha256": "63fafe423ad78512c8d28a67d484c06c60a2695ef9f1ed6e149fc22e11f378b1",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/HeroFPRightArm.prefab",
+    "sha256": "f8584dd1680f2e37e6fdee7720443be61180bce7728c1db0916121fb32298856",
+    "bytes": 35278,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/HeroFPRightArm.prefab.meta",
+    "sha256": "bd3308fbbf8bc1163bf935bfcae8470349c4f02170655f0aba74611de59dd33c",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/HeroFullBody.prefab",
+    "sha256": "0b1fe46bd8b41bd4f4ddac7b242cc2e5ec6de3bd4375a44e05431edeb74f224a",
+    "bytes": 79490,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/HeroFullBody.prefab.meta",
+    "sha256": "b756cb42cf58b7e5638b6495a75056d71f994f899e7c1e614aeaf01daec1d800",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/HeroGenericAvatar.asset",
+    "sha256": "37520a7cfc5dccc2b6fe01dced44117bab7e441e0ffe97207f6a662310df6cbb",
+    "bytes": 40510,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/HeroGenericAvatar.asset.meta",
+    "sha256": "f59afce2edac5c0722faedd7d06537dad2378947830bdc7576650957de69b5aa",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/HeroLocomotion.controller",
+    "sha256": "02b085ad5c3ca8f02c624946411860d22f37a9e3994df378627e924be6fb446b",
+    "bytes": 8358,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/HeroLocomotion.controller.meta",
+    "sha256": "65afeaa87e0bc7f9dff2f6844bdc3854fea99a2c69eb88b7371b5c2a5335b7c5",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Hoodie_Continuous_Shoulders_Elbows.asset",
+    "sha256": "4549c73ced5825a8964944a0d569cefbd5100c1fd838f2baaa159ba7476d8d24",
+    "bytes": 7250491,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Hoodie_Continuous_Shoulders_Elbows.asset.meta",
+    "sha256": "205b8a03cebf5810dc13808d377eba5b4da08ece7843b1aaa59dcc6a934c4db5",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Hood_Cords_And_ZipEdges.asset",
+    "sha256": "ebda8e42fbe8ce408102a11ef0da6b306d857281f405780cfd16254260a6f063",
+    "bytes": 71175,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Hood_Cords_And_ZipEdges.asset.meta",
+    "sha256": "5f4513e648809febd3f5b8dfbc02bd340790888f4e12c77f15216f9e1364833d",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Hood_Folded_Cloth.asset",
+    "sha256": "759486656f4443a410f98c2db6b32f316e5c616b4542c8a925881662b5a3950a",
+    "bytes": 1894919,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Hood_Folded_Cloth.asset.meta",
+    "sha256": "0066defcf5566148b37c5fd532dc30b05438f43a99fbd4487b1569aaf89eedee",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/IvoryTshirt.mat",
+    "sha256": "7292168e87b8f1ecbfc243b1d792466f5273d6eff0911c956bf279e9f91e6dfb",
+    "bytes": 3856,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/IvoryTshirt.mat.meta",
+    "sha256": "6865d822cef4b6469a2a2610e603ec262b9df5cdce02ca80cbd9a49b0c045c87",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/LeftFP_ElasticRibCuff.asset",
+    "sha256": "1daeab550ff221b20e924033c4fb613142e45982bfb62795bf7611587c87c132",
+    "bytes": 854154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/LeftFP_ElasticRibCuff.asset.meta",
+    "sha256": "4162ea8eddd802f89dcc7989f66d99444f3cb58127357d0a8cad7f13e660bc5f",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/LeftFP_Sleeve_ElbowTopology.asset",
+    "sha256": "905cc0a936520ea65a7ceab7074d08a444eca62e0abab6442ce641263b8fe655",
+    "bytes": 3729416,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/LeftFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "830818366aabf921c5406becf06f66c1ca41a84c0b1148214b6f1fad15735929",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/LeftHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "50217d312dd193b10863dd74bbe6e983e364e3123822820705d2fdd158c767f5",
+    "bytes": 4480093,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/LeftHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "01ca6dffcb4923abbbdfdc2fc24bbc2bb5e364ec1e1096f62369d4b57872d851",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/LeftHand_Grip.anim",
+    "sha256": "fc80d1c77b947630d489f24b6989530632e6e96c642346a401fba5c5edd4af76",
+    "bytes": 13517,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/LeftHand_Grip.anim.meta",
+    "sha256": "93267b46a9f5b88d9ef8cf74bf7dcec913b75dd1484d014862add872ae5c0bac",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/LeftHand_Reach.anim",
+    "sha256": "db16d00b758cd804b87a663bd51243e8582010dd1e1abb56d556dea6650a9e7f",
+    "bytes": 13738,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/LeftHand_Reach.anim.meta",
+    "sha256": "f8458f6b5232ee57b6a4364458bbb68601b8e12fd63d8c49bc956a3c50cce1a2",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/LeftHand_Relax.anim",
+    "sha256": "b8a21c50367a0cfeffffa2e21103700e5f81b2b38f51c5102a0c7546f4204f0e",
+    "bytes": 13443,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/LeftHand_Relax.anim.meta",
+    "sha256": "df3402da76093664c959c170c87430ae102f585a4d0f2e99adca95bfb625fbcc",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Ribbed_Cuffs_And_Hem.asset",
+    "sha256": "65d7b71d8c1dc312ce8546bab7fa78ca1133f90f0747cd6cee8d991cda7d07f3",
+    "bytes": 3634363,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Ribbed_Cuffs_And_Hem.asset.meta",
+    "sha256": "8b0c0192ab9b54b4e1bf34aac999dde8769ff2ddddab8aa0ee48ccb9a0598682",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RightFP_ElasticRibCuff.asset",
+    "sha256": "ff5b3943b0cbe15c509f681485df8aadc4c22f1d626274bac6925d86ab8637d2",
+    "bytes": 854156,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RightFP_ElasticRibCuff.asset.meta",
+    "sha256": "fef123f9534c6e415ec1a807d4430098e50eeace354936fdc3737d46f52a972d",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RightFP_Sleeve_ElbowTopology.asset",
+    "sha256": "39349db6fb7e70558120ebc848acc99ae8741fc0df3026d3133e8b57996d44be",
+    "bytes": 3704212,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RightFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "944c991ac66747221d108548440ef68c7ad098abee61c7bd085cddb5adf93506",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RightHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "94b375cadee78ed1b04cfe949c7fe9fe63d2df6b6d11a48334ada6f74b5bcc66",
+    "bytes": 4518866,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RightHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "5efd6ceb99c246e12d68f84ba10f7215bc9fcb91a810b7ab82d13394596c944c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RightHand_Grip.anim",
+    "sha256": "9c253cd3c3d947f982f5dfd9669e21455f768a9bd3f4c4826b8ca43d489ee9ac",
+    "bytes": 13518,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RightHand_Grip.anim.meta",
+    "sha256": "101684996f829636fe6f384bf8de2d6e1f300b51408aeff142dbc3bb4f0e24d7",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RightHand_Reach.anim",
+    "sha256": "8f340b6332a5c9dd65370a941426102c927da402d06d6f79f98a4dff52e0e711",
+    "bytes": 13739,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RightHand_Reach.anim.meta",
+    "sha256": "46231699755008cf5e9ab49a7903ddef6c3fb171c9bf79c3b28b9e346a1bbffb",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RightHand_Relax.anim",
+    "sha256": "2fce1c05d03d98976c36361de1b16b2cee3107dd4f30e9fdb1de6d3755b0fe97",
+    "bytes": 13444,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RightHand_Relax.anim.meta",
+    "sha256": "c4bf0909c416bf00e6946bc5ce8aaca873f20767048eaf252d91fb4e5050e469",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RubberSole.mat",
+    "sha256": "386a8882daf0dfee3c0bed3cbb1539909936b985105afdcff9704db269031a3a",
+    "bytes": 3856,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/RubberSole.mat.meta",
+    "sha256": "be18f69faa77a2227313194a0abd95c638eccf6720b3196181cd9c5e8dcc5d53",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/SageCotton.mat",
+    "sha256": "ebb33ad70973013488d705e0a31828e4e1f25c1d8eec2ae83df089ae6a7b5f8c",
+    "bytes": 3853,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/SageCotton.mat.meta",
+    "sha256": "a11937925143a17ae775156afe5f4f4a0f4ae22061fa788ce76b47eafe126d72",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/SageRib.mat",
+    "sha256": "26c269a240a4ef0109985017eddb9c70b0e504d99db07ad7f3a3ffe82887ed21",
+    "bytes": 3853,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/SageRib.mat.meta",
+    "sha256": "8a58b9ab8bcc426c455abbbf6022b89cded31007f37e0e1e74a0a3e90b3b4462",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/SandCargo.mat",
+    "sha256": "fe642c30be3dd0446eb5cbdab40b58f74b5e3d17f8f74be58fc7ecb0276b639c",
+    "bytes": 3856,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/SandCargo.mat.meta",
+    "sha256": "7c741ad5ad7daa0f55933bd99501b9daef5db963611f8a8524392f5fc8efb3f2",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Sneaker_BlueGreyPanels.asset",
+    "sha256": "c83f586581777a9920f4707068c6fb2165c7a38b0723920a9faa99f3743973a1",
+    "bytes": 1808494,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Sneaker_BlueGreyPanels.asset.meta",
+    "sha256": "5ea753751250e9e999e7a19883bf5212ec958b026c68245c5549d18e57057da6",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Sneaker_Laces.asset",
+    "sha256": "9b30a9344e71db9e38b924613ca6a0a16f2a3dbc656378bb8ec01a8d08dcf80e",
+    "bytes": 69621,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Sneaker_Laces.asset.meta",
+    "sha256": "6eb77e2cdc71a89e4c049b352b2c8ddef26560d91be49aad2ad08ab87ab1c3dd",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Sneaker_RubberSoles.asset",
+    "sha256": "39a9e17f6e721c3ed8613374f0edf02ed9299eb1b579046f9c3963b5ee9e217b",
+    "bytes": 3465987,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Sneaker_RubberSoles.asset.meta",
+    "sha256": "7a9b2dbf6bad1f2f2ccf68ea1f95a742a730f570ac413435afbbc29a8df262b8",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Sneaker_SculptedUpper.asset",
+    "sha256": "9ce689dd6e2560609d5711559dfc09a0ad9aa565105533436def70dcee8b68ec",
+    "bytes": 3702975,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Sneaker_SculptedUpper.asset.meta",
+    "sha256": "d40a4eddb0b60cd70438bb95b1da20dc451225f856be0c845a30184adc04a358",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/SoftBrownHair.mat",
+    "sha256": "6214ea7b8c00b6da88e2eef55aa7fd7ceb507f69e06150c3e80e49356db8feb8",
+    "bytes": 3853,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/SoftBrownHair.mat.meta",
+    "sha256": "26da9a7a79dd4c49fae74567381924454a2ba13ebcb0ca943e78a93725ff3edb",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Tshirt.asset",
+    "sha256": "7bb74dcc5699b53fb10113bf6a261836ae3f27ce8f33144cde65e9880aed74c7",
+    "bytes": 2401638,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/Tshirt.asset.meta",
+    "sha256": "6e06ed228b1aa7aa80d67659ab92133f9db6acc2b7f41739fab2d8dcf74a11aa",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/WarmDarkEyes.mat",
+    "sha256": "8ecff167b6277bfaac82441e079e4a8d87f3d4041676c5c5bc2428f9b2abe452",
+    "bytes": 3861,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/WarmDarkEyes.mat.meta",
+    "sha256": "ad5caebe50ef2216a3f0ef363de519a547ac7e5537f25429471c241631cdc447",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/WarmSkin.mat",
+    "sha256": "a70389e246b09edbfdfd15ba903a924e39abf883f34e0f6ef7dc288574bcaa91",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Generated/WarmSkin.mat.meta",
+    "sha256": "470a229055815437c83cb1cfc883019d1a8cd0629dc0e627dc1c2ffeca8b073e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/BlueGreyPanels.mat",
+    "sha256": "3beb1807cc75ce6e9ec0e0abc74cfc8ef9cd6ceb409e89c073bf93818d93f70a",
+    "bytes": 3857,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/BlueGreyPanels.mat.meta",
+    "sha256": "411bd677b1259fbccd1e38c1571d486c008c305d018a578d3c40a8073a2e0d8c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Carry.anim",
+    "sha256": "326ca61f49c5ae84d9c165778f7cf66f02955d9c2ffaf418ae6ae60b3bdd3027",
+    "bytes": 11832,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Carry.anim.meta",
+    "sha256": "6ef8ffa0475b89857f118c03fb1f75062c9862d42f05786d6be1187bb283ba88",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Deliver.anim",
+    "sha256": "1537ca46f27fe3fab53f89779cd4f84b13d5ae1f5edd9c331c14df13239d4bff",
+    "bytes": 12465,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Deliver.anim.meta",
+    "sha256": "f67236e1e00c61eaced88c78334b114d28b2dc7d2a94db02fc1aed8dc8fc884b",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Idle.anim",
+    "sha256": "952ad2c9d8f7ecc9b9191726b4839f512f4159eae3c2af12663b6aa064950f99",
+    "bytes": 12437,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Idle.anim.meta",
+    "sha256": "585fe0a4ad7105741cac50219e1d22cb4a2a29922f15257fa3f64d04fe8dddd3",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Jump.anim",
+    "sha256": "673fa7978c5a9b7e15ce26fab0b8f989ec88c71f3bf15213ee492c0ae99e621f",
+    "bytes": 12456,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Jump.anim.meta",
+    "sha256": "d2d35048f3f9d55d02232aa1e3fc7c7b4e56a202042d94557bd36ba21e5137eb",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Reach.anim",
+    "sha256": "db6db2c2c4636a5155712264b456fc222a0e47fdb168ac3201d251ed41b3b282",
+    "bytes": 12463,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Reach.anim.meta",
+    "sha256": "420be0bff11b44c7d7c9beb3b5bcf1cbe7691d2d9d8443b9398f21dd09a3c121",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Run.anim",
+    "sha256": "7d652415e1366c983de3908af06041d9d1a800d36b55ea97a58509c46a4c587a",
+    "bytes": 17532,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Run.anim.meta",
+    "sha256": "a2e9fb1f88abeb288f866abf2fe71d9c4286d7c61632fef408cbe15ffa4474c0",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Stop.anim",
+    "sha256": "33a27e0b0fbff450078d352dc3a080ea2d89894738e269993fd9c5740fbb155c",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Stop.anim.meta",
+    "sha256": "3b7decc93f9cf8126880a73ed8e2ca2d65a75377a2e4d22c27f18545e95c5245",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Turn.anim",
+    "sha256": "7a7f82ff2933bf256495046aa5781f192a5dabbc710dab8099a22b82a613ca21",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Turn.anim.meta",
+    "sha256": "fb5c160eacf241e1f660ecbf6347940a353773c6503cc0514444331926657284",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Walk.anim",
+    "sha256": "9b95d8b5f601e81ed9e28149f79c7963a3a203b3fa9543ee81272c2c798f3146",
+    "bytes": 17513,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Body_Walk.anim.meta",
+    "sha256": "52790cf7a0d1cc3c234788ca1d871d4e21ae7cec16191f46f1b24b6baddf2d45",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Brows_And_Smile.asset",
+    "sha256": "f09e0214b13aaab7de7dcb636aa39cb6d1f298857070a0432afd664acd2bebb7",
+    "bytes": 49910,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Brows_And_Smile.asset.meta",
+    "sha256": "d63c41d72a7c9419c8d7e4422e386aac018581309662b461ace5c80e484d58e5",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/CargoPants_Continuous_Hips_And_Knees.asset",
+    "sha256": "684929db4e1a9812fb5d1ebe2b4329d5eb1dc0aa363d4d0f0f8ce502a1a200f7",
+    "bytes": 717461,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/CargoPants_Continuous_Hips_And_Knees.asset.meta",
+    "sha256": "c867d5bdcd58002a06c38f36ca6b3829368f4fe1587b4823b812ac5d38e42bcf",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/CargoPocket_Flaps.asset",
+    "sha256": "0aae615c80ec9d9261a69e4bfa42bb8e3d346be40cb38aed35abae412c868ea7",
+    "bytes": 368836,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/CargoPocket_Flaps.asset.meta",
+    "sha256": "c26994aff3985136661467a5fdc06ac991174ed73d38b951bfa5f78630f9b475",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/ChalkSneaker.mat",
+    "sha256": "923bb058dd25ea8a7f094652e31b47f65a131ecf09eac0d08cd57041300e13e2",
+    "bytes": 3859,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/ChalkSneaker.mat.meta",
+    "sha256": "f42969f7b3a16067488b8044e46b0dda4743c33396dfd121180ddbb902e72e93",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/EyeCream.mat",
+    "sha256": "d455d5b3abe88178d082edc1b8636a27a3f1e91f09a8761af3c1c88d5f69d24e",
+    "bytes": 3852,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/EyeCream.mat.meta",
+    "sha256": "7be95656f0e405441e9d6123d6141680d805b29f85ba61be2f09037616d82774",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Eyes.asset",
+    "sha256": "f2ebb6634800586636ff2581375f53597d0a189f23ba815aa2242e6dae9c4d58",
+    "bytes": 33219,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Eyes.asset.meta",
+    "sha256": "80ab0f61207d475b93426ce4071aff2f467dbb6bc6d893127055db041e5363f4",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/EyeSurface.asset",
+    "sha256": "ee63a20f1887f1d1fa2e281b54fd13c144b6b1eea632fe48067a75e0edc0b05e",
+    "bytes": 52308,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/EyeSurface.asset.meta",
+    "sha256": "6b58d29233b5ac2f7cb417dd496bf4194ea067b5aca8fe49e734ea1dfdb55911",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Face_Neck_Ears_Continuous.asset",
+    "sha256": "83aa2d297c68352f8348ced3b41762ebf4808431c7161e5f88ded6d95af90b63",
+    "bytes": 583369,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Face_Neck_Ears_Continuous.asset.meta",
+    "sha256": "377c8c1d54740d69849db1f10b27ca8e2f8928cc22ee9d214e7969d3208e0445",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Hair_Swept_Clumps.asset",
+    "sha256": "4ed9c526450173a55dce51f710037eb9b5e15cd534e4504a5a765cf6df81abc4",
+    "bytes": 792833,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Hair_Swept_Clumps.asset.meta",
+    "sha256": "8a23808f5599612b378aafef8262b70e9596683f3d6e7a35e583ffe1c7f7d13b",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/HeroFPLeftArm.prefab",
+    "sha256": "69acca323846786888e52f19f6bde91416a9406ba3319d6b4932943f7020ebd8",
+    "bytes": 35208,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/HeroFPLeftArm.prefab.meta",
+    "sha256": "a8407fb000159e25697d4cfc8fc91518ecccbe6a083d2e58afa2a7ed679057ae",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/HeroFPRightArm.prefab",
+    "sha256": "b9876d25a764a59590c874a76a0b9b44a7ea33f6156eadec5c6366ce07fe0b72",
+    "bytes": 35231,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/HeroFPRightArm.prefab.meta",
+    "sha256": "8c1714ccbfd5b234a0778a19d55c51975f3bbb9efcef1d87c639d61d5e62bc0a",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/HeroFullBody.prefab",
+    "sha256": "465e4a9b7491650c5bbaf6e16a28253da9c6b6e5d6d0d60397ff614e0417b951",
+    "bytes": 79537,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/HeroFullBody.prefab.meta",
+    "sha256": "026b45604fc723f4dc23eb72de2afd8bd8f3a0aab43851c2e9a82be558d828d6",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/HeroGenericAvatar.asset",
+    "sha256": "37520a7cfc5dccc2b6fe01dced44117bab7e441e0ffe97207f6a662310df6cbb",
+    "bytes": 40510,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/HeroGenericAvatar.asset.meta",
+    "sha256": "d711f11cc6719d38e23bf970fd1cb82282edb6c4f2bc116950df19e2392ceb5d",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/HeroLocomotion.controller",
+    "sha256": "653b63e86810293d1026417d8bf61acb4cbeb4491b9809f0f21e64c0d1557221",
+    "bytes": 8361,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/HeroLocomotion.controller.meta",
+    "sha256": "fbb763be13ded1b043614c89cc0da8cce56c1b5bf18912ace7025150cdc807db",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Hoodie_Continuous_Shoulders_Elbows.asset",
+    "sha256": "d861dc7b3aa23420ef0ef42a0ca705b51dee1018618fa7078d10f8f46c96b8ae",
+    "bytes": 833690,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Hoodie_Continuous_Shoulders_Elbows.asset.meta",
+    "sha256": "b505cef89ce367784a855b5b136b5e749dab6317344d86629ed55aca7c2470b3",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Hood_Cords_And_ZipEdges.asset",
+    "sha256": "ebda8e42fbe8ce408102a11ef0da6b306d857281f405780cfd16254260a6f063",
+    "bytes": 71175,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Hood_Cords_And_ZipEdges.asset.meta",
+    "sha256": "7a89c0910c7049bc92d9b05fe28c00038a5e9267e06b335ad311b81d7f190098",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Hood_Folded_Cloth.asset",
+    "sha256": "92759d5d40ace4344c596963194e3abca28a1e586ed00345d2531bd592325783",
+    "bytes": 227803,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Hood_Folded_Cloth.asset.meta",
+    "sha256": "24792dde6b9a55e7a8c58fded26551795efffc12ca1ab8fabe2ea080db7ef356",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/IvoryTshirt.mat",
+    "sha256": "153f22d7225d7a1f27a842415634b4395239b3ecdf8ef50411f7b797e3834543",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/IvoryTshirt.mat.meta",
+    "sha256": "26564146c7aeb90584571fc75f03e02ce05f3f12f65972daded767cc2cf855e2",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/LeftFP_ElasticRibCuff.asset",
+    "sha256": "73f6072853e190eff34a2bbb3219aa90054a8aff12c65d6cbb809c23030a86b0",
+    "bytes": 115997,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/LeftFP_ElasticRibCuff.asset.meta",
+    "sha256": "2fc1ad71e38bbea012d9dbb9fa351f40551364e0030a74eb4b98b8143d118941",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/LeftFP_Sleeve_ElbowTopology.asset",
+    "sha256": "c81e48e67f0dc69fe0d1083c7f4791b7c066d78673e2d6d14ef5e77b2bc2b77b",
+    "bytes": 424762,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/LeftFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "63be916c582ed441f598dee92557b8336ef60bc5c0f7774d7d19232a7576635e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/LeftHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "3598320d55d0693b2594a502a7475c13577507a88151ec7ec240f43c822b08bf",
+    "bytes": 527136,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/LeftHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "477c850eb816c4db8bc906e5cc9ee00a8b2c460f97bee3110c051a6697516825",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/LeftHand_Grip.anim",
+    "sha256": "fc80d1c77b947630d489f24b6989530632e6e96c642346a401fba5c5edd4af76",
+    "bytes": 13517,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/LeftHand_Grip.anim.meta",
+    "sha256": "bf679c313de1ad3f431b970001147ba630aee8189698313f2b2c365c5dd0ce81",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/LeftHand_Reach.anim",
+    "sha256": "db16d00b758cd804b87a663bd51243e8582010dd1e1abb56d556dea6650a9e7f",
+    "bytes": 13738,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/LeftHand_Reach.anim.meta",
+    "sha256": "3e11d058649d8c78f366e4d0bd087627d38b12136a6ea1754edd3f63b4c2fc15",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/LeftHand_Relax.anim",
+    "sha256": "b8a21c50367a0cfeffffa2e21103700e5f81b2b38f51c5102a0c7546f4204f0e",
+    "bytes": 13443,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/LeftHand_Relax.anim.meta",
+    "sha256": "1cee87ef2b6069e2e7c688273b5a0b06fdef953ff2a14013fa90ba9460db2c62",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Ribbed_Cuffs_And_Hem.asset",
+    "sha256": "de1dd9a7a525b93692b48d5d5188519bffd25d230ed976c0c72f545032bfd777",
+    "bytes": 469070,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Ribbed_Cuffs_And_Hem.asset.meta",
+    "sha256": "7409c860718f5aba4a7efe334a77e53287cd2bbe2273849cd9f0a1dd45cba044",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RightFP_ElasticRibCuff.asset",
+    "sha256": "da547ca11cb3a0ab6761f37bc81af52e804ed6e20cd8c55288fb13a37dd8fad1",
+    "bytes": 115999,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RightFP_ElasticRibCuff.asset.meta",
+    "sha256": "c4bd850cb5e1c63db8b2f89ee3a624b8349b1a92628a6b2137b7dadbaff554a6",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RightFP_Sleeve_ElbowTopology.asset",
+    "sha256": "8fb1e73f5bdb036a2724a2f28cfe8df75452fc3c02dadc80ecde1dfab62f5c84",
+    "bytes": 424580,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RightFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "b9d06711c96a89696d33781e3cff1d04506d8afe014dbc989e476b2b67be5c53",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RightHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "83968b6fa4b11645dd06cf563b6cfc55c3fa43326f9f69886249bf664b11b40a",
+    "bytes": 521142,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RightHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "b2151a7749a8918fb0380d435e7f4fdb51c6ed93489c2fcab6f9f00ab3af0d84",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RightHand_Grip.anim",
+    "sha256": "9c253cd3c3d947f982f5dfd9669e21455f768a9bd3f4c4826b8ca43d489ee9ac",
+    "bytes": 13518,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RightHand_Grip.anim.meta",
+    "sha256": "902af243b5fcf1263ba97196f6227c894a3ad3457e58316932b055f80f6b31f6",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RightHand_Reach.anim",
+    "sha256": "8f340b6332a5c9dd65370a941426102c927da402d06d6f79f98a4dff52e0e711",
+    "bytes": 13739,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RightHand_Reach.anim.meta",
+    "sha256": "d8813ae7586e3ff3f7d0da5311e932430dd4bb7d80b27e5b9ecf26229e25c7ce",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RightHand_Relax.anim",
+    "sha256": "2fce1c05d03d98976c36361de1b16b2cee3107dd4f30e9fdb1de6d3755b0fe97",
+    "bytes": 13444,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RightHand_Relax.anim.meta",
+    "sha256": "1a28d1f6a538b189d9a0d851778185d0bcd98fbe8a7dfff36839a88eb6d39a66",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RubberSole.mat",
+    "sha256": "7e278b313cd231c8a74ac96dd100882503412b0a891401fb361a84b1189101e2",
+    "bytes": 3856,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/RubberSole.mat.meta",
+    "sha256": "d43183f5697de6e57ff9a0ec118dfbfdcc3a460d7ae033b3c222fb7833b4d797",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/SageCotton.mat",
+    "sha256": "f03e85ae525d16f1c183af97d483126bd940c422e9e815395fb66d27824f8d41",
+    "bytes": 3853,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/SageCotton.mat.meta",
+    "sha256": "c430fb74b2024d170f9e45ea9f2f44d807152fedfa0050f956dc4c5413cc2318",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/SageRib.mat",
+    "sha256": "c9297c56732db0ae6326ea8df3005716a751a20f1e306af1b8804ddd2e3654c5",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/SageRib.mat.meta",
+    "sha256": "118d1807eda402a23c86438ec51b97a7073c4e157aa950b973f07c7b494714b4",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/SandCargo.mat",
+    "sha256": "ee172eeadedaf85af118b235161e75ec91a7a12e0f0412784e932b40aeae85c2",
+    "bytes": 3853,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/SandCargo.mat.meta",
+    "sha256": "06283f7eaaa91d7187c1bbc8b08edd231cc995cb8e35377fdff392587f4bf566",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Sneaker_BlueGreyPanels.asset",
+    "sha256": "c8f79439e14e183624399ed850c5161b3bb358f2d969063a45adf51828fe2c7d",
+    "bytes": 222524,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Sneaker_BlueGreyPanels.asset.meta",
+    "sha256": "b4ef06d92332103b2274ebfc9278a284fffadcabaab020a84a871f03a323e2f8",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Sneaker_Laces.asset",
+    "sha256": "9b30a9344e71db9e38b924613ca6a0a16f2a3dbc656378bb8ec01a8d08dcf80e",
+    "bytes": 69621,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Sneaker_Laces.asset.meta",
+    "sha256": "dec0abebd02e289b63cc4a2688632292d983d04034f878b77d660529844b4142",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Sneaker_RubberSoles.asset",
+    "sha256": "f6bda3935a37e763ab0785465446d99ce5462d33d943f3237688bdfc0cd340ec",
+    "bytes": 370032,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Sneaker_RubberSoles.asset.meta",
+    "sha256": "b3a59e1b586bf53eba6252c75143fd225d7bd16fff4a71de17d4d601645dda16",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Sneaker_SculptedUpper.asset",
+    "sha256": "ffadb5f1f8dda513fc4404648b9c77d45d01ac6b5f593ae3f4730f8445cfb65f",
+    "bytes": 435426,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Sneaker_SculptedUpper.asset.meta",
+    "sha256": "8aedbc32a6b32298814944f8d438eed053e9de203958170d0fba0120ae102858",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/SoftBrownHair.mat",
+    "sha256": "fbb326b5b88361c3c95709c92a3310e33f652a631b087ccf3fedf65570601816",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/SoftBrownHair.mat.meta",
+    "sha256": "b2d92d4859120264998599e81d43be1fcb4ca673536115fb224b95221815f935",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Tshirt.asset",
+    "sha256": "0612e8c1120b24a87512576f98803586ab3aafdd0d3750a6a28de435b343183c",
+    "bytes": 277034,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/Tshirt.asset.meta",
+    "sha256": "11f408f0ac004dd3925c1aafc12fef82ac4e5e5f8e6c183546c525e7bc007bff",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/WarmDarkEyes.mat",
+    "sha256": "005fb068fb69e5b9428e833a055a9090dc5412509169ee2877d2123e41aa5bc2",
+    "bytes": 3860,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/WarmDarkEyes.mat.meta",
+    "sha256": "6217acdedfe2d16f4b1c42260136534e04c125a183e065deff741866a3de6151",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/WarmSkin.mat",
+    "sha256": "3b8385360ea5b5c252f7313461df1263c521f4351d4523cd2d6301559316164c",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV2/WarmSkin.mat.meta",
+    "sha256": "fd5cbec9ac879e2b96f426784f7cc76995beb3831239f48689b9304ea55c0088",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/BlueGreyPanels.mat",
+    "sha256": "68ff9efc5a02a18bd2e146d859b3ee0b9fad2fe4e32ca65cb3820bd73c219e49",
+    "bytes": 3856,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/BlueGreyPanels.mat.meta",
+    "sha256": "0ac0b1194a47d735c66afebabbf5b3f0347fdd782834ffa607d5164cdb9862c0",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Carry.anim",
+    "sha256": "326ca61f49c5ae84d9c165778f7cf66f02955d9c2ffaf418ae6ae60b3bdd3027",
+    "bytes": 11832,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Carry.anim.meta",
+    "sha256": "8641acdd6f1a16490d8e3b84a3f2d9770b53752c06eb1f776cbb750e4b5d04d4",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Deliver.anim",
+    "sha256": "1537ca46f27fe3fab53f89779cd4f84b13d5ae1f5edd9c331c14df13239d4bff",
+    "bytes": 12465,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Deliver.anim.meta",
+    "sha256": "7728aec7f3310f5c851dd754630fcecc264d53261615bbb72ea143ea85db7ca6",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Idle.anim",
+    "sha256": "952ad2c9d8f7ecc9b9191726b4839f512f4159eae3c2af12663b6aa064950f99",
+    "bytes": 12437,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Idle.anim.meta",
+    "sha256": "24ba8ef96c64b2761b8d3e420fba4fdcdce0e8f4cc992cb126a190b756ddf6f6",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Jump.anim",
+    "sha256": "673fa7978c5a9b7e15ce26fab0b8f989ec88c71f3bf15213ee492c0ae99e621f",
+    "bytes": 12456,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Jump.anim.meta",
+    "sha256": "84037710a9a6506c5db2c8885366f9809b293c61edf243944609138578666bce",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Reach.anim",
+    "sha256": "db6db2c2c4636a5155712264b456fc222a0e47fdb168ac3201d251ed41b3b282",
+    "bytes": 12463,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Reach.anim.meta",
+    "sha256": "47cb6623306f9c5413678e51c0c67eec386beea5fa25bdf4298d9e959e7316f7",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Run.anim",
+    "sha256": "7d652415e1366c983de3908af06041d9d1a800d36b55ea97a58509c46a4c587a",
+    "bytes": 17532,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Run.anim.meta",
+    "sha256": "740756e9490e1811ea6b047ac49f2372139e256b5af5f5f326e371d9201e369d",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Stop.anim",
+    "sha256": "33a27e0b0fbff450078d352dc3a080ea2d89894738e269993fd9c5740fbb155c",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Stop.anim.meta",
+    "sha256": "f1207797c62c3698f1296d53066b04d401f9573ab5aed2057296e9f1480cda7c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Turn.anim",
+    "sha256": "7a7f82ff2933bf256495046aa5781f192a5dabbc710dab8099a22b82a613ca21",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Turn.anim.meta",
+    "sha256": "b312ff856bbd022bd881ac8671202f1a4a73eeb91f1b8ed17ce51dc9e575f6cd",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Walk.anim",
+    "sha256": "9b95d8b5f601e81ed9e28149f79c7963a3a203b3fa9543ee81272c2c798f3146",
+    "bytes": 17513,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Body_Walk.anim.meta",
+    "sha256": "93a4bc17619523268b351c067e77cb9eb6f4e2f2f0c41ec38c119f6eaeb3d73e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Brows_And_Smile.asset",
+    "sha256": "1d8920aaec03bf96a0cbfc5d9e88344906259847074a5863f5ee45e39ec3772c",
+    "bytes": 49906,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Brows_And_Smile.asset.meta",
+    "sha256": "baaa405d55050e7f828ab6ed54a9277b34a5a88fb75a639058afbe7a1a52bc5c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/CargoPants_Continuous_Hips_And_Knees.asset",
+    "sha256": "8a457c8b6927324dd6921a44a3663c8c16d638fe3f8ca38e1eb3112001c5a251",
+    "bytes": 717457,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/CargoPants_Continuous_Hips_And_Knees.asset.meta",
+    "sha256": "eadfb0d86c73829023d56b39ed1b93c9b6559f45e625b311b7562b2d4814cba0",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/CargoPocket_Flaps.asset",
+    "sha256": "32f4f3068b5f314bb1a6d54a749490cf1bc8918dbb1b3d7b1198994bad743885",
+    "bytes": 368907,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/CargoPocket_Flaps.asset.meta",
+    "sha256": "d8999288d1c2eb1921eb5564b4e9b8d78f0dd93cb2e5976644b66d1177f068b2",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/ChalkSneaker.mat",
+    "sha256": "c4fa19cd6a7fec606dd0eefbe4c33694bd7ba10f9d6ca9a127000e73acf5aec9",
+    "bytes": 3859,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/ChalkSneaker.mat.meta",
+    "sha256": "3f143decd65337e0c7c42ab42d43fcf0b6c94463b1888da92efdf07864d1a2a0",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/EyeCream.mat",
+    "sha256": "c4a5b64bc0eac211060955f0c81fef9104086549a3f796b2f074faf84f5cdddf",
+    "bytes": 3852,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/EyeCream.mat.meta",
+    "sha256": "199a4e75317fbb0571ba162994fe77d6c2d14450d88f606518c0b6717f62ee86",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Eyes.asset",
+    "sha256": "5ba01e1b07318fc4ec1b1dbaf461d997feff960a218f7c6bccd5a600edb6dfcf",
+    "bytes": 33212,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Eyes.asset.meta",
+    "sha256": "044c285562a659cf84d00d72c36779580f2646717664d8e5e1d1f0ea771f9585",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/EyeSurface.asset",
+    "sha256": "d2f3cac0bc80ee7aff100f978bd435e659286f6135896f4bfa2ee9708d5b66c4",
+    "bytes": 52304,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/EyeSurface.asset.meta",
+    "sha256": "99aac96ca1e4f51a8e629ac7702bf1305015184e6f275a5fed7af644902fccae",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Face_Neck_Ears_Continuous.asset",
+    "sha256": "9af834515e79fbe315e837cc752514cdef0e43a30d8bffd5b5f85d5259d39db2",
+    "bytes": 625141,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Face_Neck_Ears_Continuous.asset.meta",
+    "sha256": "a3ede880c006740978f143501c9c5724817fda34b91afeb7ce6b63b539662c3e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Hair_Swept_Clumps.asset",
+    "sha256": "0a423c870fc894f6cae86525c161fe66163bdd013776e156d62082cf0eb1ca81",
+    "bytes": 792827,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Hair_Swept_Clumps.asset.meta",
+    "sha256": "b7cbf2d75a224059a32506c44a925407e1cd49fe692d6d59fb3e68de5779e33a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/HeroFPLeftArm.prefab",
+    "sha256": "fd8151e4ff16b620fa1e63367b75e291baeec3f4e168f980a00c0c44ee199eb0",
+    "bytes": 35270,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/HeroFPLeftArm.prefab.meta",
+    "sha256": "665899aba817ec2c17e12071eb1c806a98a4d36e2e18fc6b8050c23077bb4e09",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/HeroFPRightArm.prefab",
+    "sha256": "9c9237dfb6e28979f59a72b91653ba6c9e0a4d40f32a5b651de7c15e72512d82",
+    "bytes": 35274,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/HeroFPRightArm.prefab.meta",
+    "sha256": "2add3dda6d0c39ce2d8229b78ddd5116c02b0aa15162023afed0a49a0002851c",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/HeroFullBody.prefab",
+    "sha256": "90ac7dcb24c945c03d745fe6bef3d6133d1fef2edffc041cf006bd3c92db9de2",
+    "bytes": 79705,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/HeroFullBody.prefab.meta",
+    "sha256": "8144768b4ca55bf78099927dcab244c8a38a601ac0f9837f30ea5d51d309ebdd",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/HeroGenericAvatar.asset",
+    "sha256": "03df82e0b9ae837084860bedb209264ee130c4a80fcaee01db5625074ddbf787",
+    "bytes": 40514,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/HeroGenericAvatar.asset.meta",
+    "sha256": "40b4f0e518d29765c03900994050041b5773d5e4e240c5ed83855c208e221b79",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/HeroLocomotion.controller",
+    "sha256": "c4ca4ebef5a77a13e1a2cbb3f5b14d1c74ff99e97f0a48d610a3143935c9b9f8",
+    "bytes": 8360,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/HeroLocomotion.controller.meta",
+    "sha256": "59f3c3dd28080687c2ace33cfa18ab8a10ceb7b008d827b249872d3755d4902a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Hoodie_Continuous_Shoulders_Elbows.asset",
+    "sha256": "e62da3b40e4fc695e66822c04a5cf0a6d1d08d98bd8a33dbe71086e069b37900",
+    "bytes": 816302,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Hoodie_Continuous_Shoulders_Elbows.asset.meta",
+    "sha256": "a3e436eab5d2a7cf49623e013985c22110ecce11ad1b6f5c20f065b6caaa8256",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Hood_Cords_And_ZipEdges.asset",
+    "sha256": "cdf6f78dc1119000ef1b36d5bc2a551e963d98456d4e8b73d024523c15e7d167",
+    "bytes": 71111,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Hood_Cords_And_ZipEdges.asset.meta",
+    "sha256": "231a4c961c63f5dc7f92efa551c3707557b4cce588b63f80c490c9704585c78c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Hood_Folded_Cloth.asset",
+    "sha256": "4691555f5955505f37bfcdf04f865f7308713e75d32a762de419779f0721d9b5",
+    "bytes": 227800,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Hood_Folded_Cloth.asset.meta",
+    "sha256": "334492b9946bcd52b540b2026f91710f3ff0242db7d8db26d17c9b317e24c6bb",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/IvoryTshirt.mat",
+    "sha256": "6543a94567503405b4b73b79199a842f37d35ee0c14a327844738c5bf5ab55a7",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/IvoryTshirt.mat.meta",
+    "sha256": "29735d0e4b537233835fec404cbcef4a9a16c8f319d828b4758879b5fc4b2c2f",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/LeftFP_ElasticRibCuff.asset",
+    "sha256": "72c964d4cfc0cb163a88b7278439fa66028a0a57a8431f4b6c07667d31959e63",
+    "bytes": 116009,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/LeftFP_ElasticRibCuff.asset.meta",
+    "sha256": "823da51e215ac2196e9bebc7dbadb042c7bed990141e9a72335eefd51aa89cc3",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/LeftFP_Sleeve_ElbowTopology.asset",
+    "sha256": "aece5b3224934b1f8e6946994078d985c952ee9817fd150b49478681702ccaa6",
+    "bytes": 424787,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/LeftFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "dff8efd1e410d4c21a3e32b8291fb8748efe4a4799fa38d43623c7af9e1f4871",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/LeftHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "d488a988fa099a234152bd5f0892448df38d6698da6c4e08bce0551882b3e754",
+    "bytes": 527157,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/LeftHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "19226544cafa18b1f4a9dbe0b977470c1689535351f24c5aad157c9cd5e9ec36",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/LeftHand_Grip.anim",
+    "sha256": "5de929fff2a8e490c68cd4d27219b9998609234bb26d606519f64b27f7a5f580",
+    "bytes": 13517,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/LeftHand_Grip.anim.meta",
+    "sha256": "948507581695a9fd9a5a04fe70a261cb692e7ef929034b6c9cba5b3d43a312a1",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/LeftHand_Reach.anim",
+    "sha256": "5805839941f05ae880ba7893dafd48a5714001fa135db98ab1afb65ca752cb27",
+    "bytes": 13553,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/LeftHand_Reach.anim.meta",
+    "sha256": "9a5831089b821bd575577d3c8e66ccc4e7ef909c1540adbdcbcfc92bd04a5eeb",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/LeftHand_Relax.anim",
+    "sha256": "b8a21c50367a0cfeffffa2e21103700e5f81b2b38f51c5102a0c7546f4204f0e",
+    "bytes": 13443,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/LeftHand_Relax.anim.meta",
+    "sha256": "a96dd4608f892cd2b71b5fc7b2fba183cb84fc548a04dfa58757a25d19b62f8e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Ribbed_Cuffs_And_Hem.asset",
+    "sha256": "58ebada12b3282b20d0cfb21e9c180a33b44fbb9898fee43dbcecf2472aa96de",
+    "bytes": 469176,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Ribbed_Cuffs_And_Hem.asset.meta",
+    "sha256": "666eb79839be3b899ff3f7d9cdb0f5b0d38f5c67b0d4a3b4e4abddfa9690de9e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RightFP_ElasticRibCuff.asset",
+    "sha256": "7f0755cd487afb2ff25b318ab1b7ff841dc51a09c6ecee078413ddb0a099fb37",
+    "bytes": 116011,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RightFP_ElasticRibCuff.asset.meta",
+    "sha256": "22611670bbf43268e93ef4da0c763387dee4f729b07647e3d0aa3ea46e614772",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RightFP_Sleeve_ElbowTopology.asset",
+    "sha256": "415f276fda633facedfcfc40f8c2378fe33dd8eb5537697ecbda568dfa03d084",
+    "bytes": 424604,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RightFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "fd88c4cc7f23adf4e496c91ce8422068719860ef42bf3304e8e184533fca3cb5",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RightHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "79b28e569554ca66ddf2adfd45f46e4548a22d57e9d30daf208c817b9abe5b69",
+    "bytes": 521149,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RightHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "6a630cb35bae0a4a8ca967b5229dd19001d9f0444d4afeafd2570c847ca8967f",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RightHand_Grip.anim",
+    "sha256": "371bb317e2b713dc288ed7f852c0511b63b0d1d6a3edc05fae6b88bba20bda85",
+    "bytes": 13518,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RightHand_Grip.anim.meta",
+    "sha256": "b81a3897fdc73f5a5a1344901762287c6163cddcd92506cf61d94a17acddf985",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RightHand_Reach.anim",
+    "sha256": "e34caf8af9286c404c8e22c78e0f0e6ffc7d243d82aa59432965dce2ca3494f5",
+    "bytes": 13554,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RightHand_Reach.anim.meta",
+    "sha256": "2ad16b669901d1a45670b951dfe01a7600f0d81d0bf9a50c7a1098992aecc49e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RightHand_Relax.anim",
+    "sha256": "2fce1c05d03d98976c36361de1b16b2cee3107dd4f30e9fdb1de6d3755b0fe97",
+    "bytes": 13444,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RightHand_Relax.anim.meta",
+    "sha256": "343576ec41106b56c361ef46fa481edb98df5c6f8e84bc73902b12b64e06f69a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RubberSole.mat",
+    "sha256": "1b69ae1de627af158371c5155457da34ed46d5c571f745727f84175bbe43e400",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/RubberSole.mat.meta",
+    "sha256": "e9a97eeaa49e47116ccd1900d5e2856b2397313622bab29d40e0ac8802531356",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/SageCotton.mat",
+    "sha256": "b91817e833d0cc380edf6fa6480caa82f99ccfeb2b6f127d76738b4efa5f007b",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/SageCotton.mat.meta",
+    "sha256": "3dcfdbd395872fc16cc84d69292790859168814913269c19f019b6d58a404f3a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/SageRib.mat",
+    "sha256": "2a241260c5a7eab2695638aa4a5e7f11187bac54ef85ced51ee0583e3f168f73",
+    "bytes": 3853,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/SageRib.mat.meta",
+    "sha256": "c51199691a64b53f9e1331b40b9bbe30b49c3d53f943a702486fce43db2a949f",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/SandCargo.mat",
+    "sha256": "e0d9257de256424b82c89be31208ce08a6c3ff1515a0dd068d9df70ce4526c16",
+    "bytes": 3856,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/SandCargo.mat.meta",
+    "sha256": "df34b6a7518487df3cbf5d9d2d3f6bad28e30b6b4326261b0856ab92ea6c78dd",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Sneaker_BlueGreyPanels.asset",
+    "sha256": "73b639c3c67e2baaabb7811494348448d74ff4790b911225a09cf3d4d324f816",
+    "bytes": 222564,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Sneaker_BlueGreyPanels.asset.meta",
+    "sha256": "ab424d85bf74cbcec248949f22643188ff639fefcced9619fbcb165c560c4022",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Sneaker_Laces.asset",
+    "sha256": "9420900bb042f6c298e421f6bad293474f4ccec6fcb7c6474aadb94ce0b32c91",
+    "bytes": 69617,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Sneaker_Laces.asset.meta",
+    "sha256": "2b2b12d27dcc251749a7d5c9ce3b818e5b2f1478ac41603c1fc3bbc6a9eee4b9",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Sneaker_RubberSoles.asset",
+    "sha256": "29e456432d4afbe85bdb849af8740f052b767408694aa94ac9b1411fc2637739",
+    "bytes": 370013,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Sneaker_RubberSoles.asset.meta",
+    "sha256": "9a760b3e681977106fd27c6edc245493da6850b4600bea83fa47d2c6c37e9c68",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Sneaker_SculptedUpper.asset",
+    "sha256": "7f2063b44b26a0ef41ca665059f72a84b6feb4f7635cd37668d70e3727c1396c",
+    "bytes": 435430,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Sneaker_SculptedUpper.asset.meta",
+    "sha256": "9b6d34d3439bae66f7dbd740ebeb647d39f32498598e090322d476c415dc5e81",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/SoftBrownHair.mat",
+    "sha256": "b2efbea683f259d3c778f5081816c48bb616c0f2ce0ec3580b7727d383f2f4ba",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/SoftBrownHair.mat.meta",
+    "sha256": "a4dbc1e2b7245f6568ff7ee73ef08c34ba43ffefad7dc746098ba4b111da67bb",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Tshirt.asset",
+    "sha256": "16b1e39434852f9bc0cf30842cdd882c2becb8d490732c142ce15cad53573ad8",
+    "bytes": 276990,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/Tshirt.asset.meta",
+    "sha256": "2206d85bae85444ed39391bb17f2e1cca3aac449f263aed85412345621e1cd75",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/WarmDarkEyes.mat",
+    "sha256": "f1c6b22c84bad8374b1065a11296cc6e5f2fa51aef60ed3327e12fc7db2a4a7e",
+    "bytes": 3861,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/WarmDarkEyes.mat.meta",
+    "sha256": "b2e4a0fcffcab731ed237ac7ce90a4f487325ccfe149cdaedfd36b2d8a9ad7e3",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/WarmSkin.mat",
+    "sha256": "f445ab214a51252626527afeadf58349fc582a5d6ecbeaded5e45b12670ba905",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV3/WarmSkin.mat.meta",
+    "sha256": "7b9aac37a5ac4293a5dfc8c74d0e947acc3b19bc3298799fba390fd426156e3e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/BlueGreyPanels.mat",
+    "sha256": "a76dbde82ac410dcdfadda3bc1f54e186fbce69a5953eb4a2561f269c1db93f5",
+    "bytes": 3857,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/BlueGreyPanels.mat.meta",
+    "sha256": "db377cf40e41377ef13c58d614785f97e5bace8b4242d7ba76380ed11b659df2",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Carry.anim",
+    "sha256": "326ca61f49c5ae84d9c165778f7cf66f02955d9c2ffaf418ae6ae60b3bdd3027",
+    "bytes": 11832,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Carry.anim.meta",
+    "sha256": "23346e62c93f7d027704b0953d6e11b7e571bd83af5fc1141bfe5f4644cdf186",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Deliver.anim",
+    "sha256": "1537ca46f27fe3fab53f89779cd4f84b13d5ae1f5edd9c331c14df13239d4bff",
+    "bytes": 12465,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Deliver.anim.meta",
+    "sha256": "1e97dbec9a7d9a9920906bd570c6f8cf589cc0e6b7bbc2e68624f41a0f334953",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Idle.anim",
+    "sha256": "952ad2c9d8f7ecc9b9191726b4839f512f4159eae3c2af12663b6aa064950f99",
+    "bytes": 12437,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Idle.anim.meta",
+    "sha256": "30532463083686165ff334020aaa25a68746f0dd79e454af4cb6fdd4795e690c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Jump.anim",
+    "sha256": "673fa7978c5a9b7e15ce26fab0b8f989ec88c71f3bf15213ee492c0ae99e621f",
+    "bytes": 12456,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Jump.anim.meta",
+    "sha256": "7f0d044689f94cae315c4639f9f78f8e8dcfe37ed71acf25223588a91796bf83",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Reach.anim",
+    "sha256": "db6db2c2c4636a5155712264b456fc222a0e47fdb168ac3201d251ed41b3b282",
+    "bytes": 12463,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Reach.anim.meta",
+    "sha256": "fa0bd8f6bb7be0aa90f78c0a3c907aa96be802b3b75339ca236fadb8dea59fb9",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Run.anim",
+    "sha256": "7d652415e1366c983de3908af06041d9d1a800d36b55ea97a58509c46a4c587a",
+    "bytes": 17532,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Run.anim.meta",
+    "sha256": "b69c2ea91af1b6d81bf3ba25040d132f1f58f7838a2e939c0ffeac855ec76705",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Stop.anim",
+    "sha256": "33a27e0b0fbff450078d352dc3a080ea2d89894738e269993fd9c5740fbb155c",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Stop.anim.meta",
+    "sha256": "51668fc0acdead50588a8555e4ecdf948874f118479f7053cd10b0a51b8b6098",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Turn.anim",
+    "sha256": "7a7f82ff2933bf256495046aa5781f192a5dabbc710dab8099a22b82a613ca21",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Turn.anim.meta",
+    "sha256": "7c2fe509d9af364d027fdb658dde3522a9b51606d97489c21ef58afac1db861d",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Walk.anim",
+    "sha256": "9b95d8b5f601e81ed9e28149f79c7963a3a203b3fa9543ee81272c2c798f3146",
+    "bytes": 17513,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Body_Walk.anim.meta",
+    "sha256": "db6782de4fb88de42b72c70e71e125321a8ecad44769a54ae1e2df9899f34d03",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Brows_And_Smile.asset",
+    "sha256": "9309459036184c6d831a63fabe78559974c8da00915d3e21c3d3c6f48529bb5b",
+    "bytes": 49900,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Brows_And_Smile.asset.meta",
+    "sha256": "1f3704b11db94feb3fc73bc57ca72330194b90996ab950fc40ca751a10aa1740",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/CargoPants_Continuous_Hips_And_Knees.asset",
+    "sha256": "d67199f542e7feeef4da83e6ee1cc5b9d217f7af034603da220e286bf11bfcdd",
+    "bytes": 717434,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/CargoPants_Continuous_Hips_And_Knees.asset.meta",
+    "sha256": "48b82c7103928b98357674ee406a9f18c13794f06a4b6131f66f7a11014cb923",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/CargoPocket_Flaps.asset",
+    "sha256": "32f4f3068b5f314bb1a6d54a749490cf1bc8918dbb1b3d7b1198994bad743885",
+    "bytes": 368907,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/CargoPocket_Flaps.asset.meta",
+    "sha256": "d6062ce14d454435aaafff96d16458d60ffffc5cfd2f65c501c49e0791488080",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/ChalkSneaker.mat",
+    "sha256": "1fa39001fb7398da8bff75cae15de8f4566893d1470dd2675c69179d85ebde3a",
+    "bytes": 3858,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/ChalkSneaker.mat.meta",
+    "sha256": "00ef3c91627fabf4c58ae15f7945b7b9ca6d5e20f587642f5c93fa8bb231a3f1",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/EyeCream.mat",
+    "sha256": "9e43a676f485086691bfacd19f50ef0996a25864211cbf46a6f819570e0a0156",
+    "bytes": 3853,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/EyeCream.mat.meta",
+    "sha256": "7ca977e3f8e1fc3e8ff5117d818b1dde2fb0613f0b183523aef61459c178ef2a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Eyes.asset",
+    "sha256": "5ba01e1b07318fc4ec1b1dbaf461d997feff960a218f7c6bccd5a600edb6dfcf",
+    "bytes": 33212,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Eyes.asset.meta",
+    "sha256": "39599dfaf92a1e59f43b80b58ad1317e84be5dc79aec9bdbcf5b1fa57074cd29",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/EyeSurface.asset",
+    "sha256": "d2f3cac0bc80ee7aff100f978bd435e659286f6135896f4bfa2ee9708d5b66c4",
+    "bytes": 52304,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/EyeSurface.asset.meta",
+    "sha256": "31a017f1c2e9ce5eca61cf4f9aff48be4008e80011b58516ece35f22b6ab219a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Face_Neck_Ears_Continuous.asset",
+    "sha256": "ade68c10d4b227e9023a94f4f968f2cd6ebf8d0798aa5bc83690f119c3cc0f8d",
+    "bytes": 627251,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Face_Neck_Ears_Continuous.asset.meta",
+    "sha256": "515bd2810d2308635312b1369657b12b549d0cf656fbb2ff4ddaa19171c640bd",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Hair_Swept_Clumps.asset",
+    "sha256": "2bf371919f51e3f5972d8692105d2d7e841baba4e1c10573339d5d0d61f40bb3",
+    "bytes": 792824,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Hair_Swept_Clumps.asset.meta",
+    "sha256": "44614d6027029ef2b7fa6c40e5e51b50c107b6199028782ffee12f4da6a68f08",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/HeroFPLeftArm.prefab",
+    "sha256": "e34a3310d7e382ac637fe5767b720e2405ed30f323c44d19f7c1048349c2142a",
+    "bytes": 35266,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/HeroFPLeftArm.prefab.meta",
+    "sha256": "ce59ac22c2f09fe0c8f752592f6eba23f4006b9a14ce191e2c19e3145a861ec0",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/HeroFPRightArm.prefab",
+    "sha256": "191460f92ed5a4295da07c16665f9c83a08b9ca140b7af1e881b71af6f02a1ff",
+    "bytes": 35274,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/HeroFPRightArm.prefab.meta",
+    "sha256": "ef00c3aa3e228155c6635f31bea0dbda50dd75cc3b9c0d2e109b092bb2855ca9",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/HeroFullBody.prefab",
+    "sha256": "f8caac38b21e2fdc5d5ac15c5fe561c7474fd65e49a5845c57ccd7a6dd259f07",
+    "bytes": 79675,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/HeroFullBody.prefab.meta",
+    "sha256": "58158e52fc2cadd2df8f3323f5de208c1878c1b8f060cd872d0e306400bbfa64",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/HeroGenericAvatar.asset",
+    "sha256": "03df82e0b9ae837084860bedb209264ee130c4a80fcaee01db5625074ddbf787",
+    "bytes": 40514,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/HeroGenericAvatar.asset.meta",
+    "sha256": "fdd99e1c38edb74663fc6ae25fec32c09c6ee873db10da24af221ec1f62ae038",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/HeroLocomotion.controller",
+    "sha256": "189d0e7593e066a5767db05ac01a71917415c59e8881e221757c2ec71dcedb4c",
+    "bytes": 8360,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/HeroLocomotion.controller.meta",
+    "sha256": "79c2f98efca9663bdc7569ff32ee6d8a01fbafc6ab46f6d87f032e009be9e29a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Hoodie_Continuous_Shoulders_Elbows.asset",
+    "sha256": "eed0bf87f49c4cdd01f4866e4b7e8e41b0f4afee92908e7b4f35edab29927330",
+    "bytes": 816249,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Hoodie_Continuous_Shoulders_Elbows.asset.meta",
+    "sha256": "ff50afc28f0f59a69fc2e804403c7d80ea52aa9f2d6c952c84856125b6b00f2e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Hood_Cords_And_ZipEdges.asset",
+    "sha256": "cdf6f78dc1119000ef1b36d5bc2a551e963d98456d4e8b73d024523c15e7d167",
+    "bytes": 71111,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Hood_Cords_And_ZipEdges.asset.meta",
+    "sha256": "1168098c96b4f2eab9b1569052a0a9ec9b23f6a85cad5a2a74e790c3ed1bd8ca",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Hood_Folded_Cloth.asset",
+    "sha256": "4691555f5955505f37bfcdf04f865f7308713e75d32a762de419779f0721d9b5",
+    "bytes": 227800,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Hood_Folded_Cloth.asset.meta",
+    "sha256": "7bf0b3e66498fdb9affcfe5ec16b5d30a8c69afb7a8b61b56d5663c02c1d1462",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/IvoryTshirt.mat",
+    "sha256": "a7834f820cebaad72456f407ec78504b02b99c3ba0d40a3f2725efc557c4b943",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/IvoryTshirt.mat.meta",
+    "sha256": "a38d34322d021096f6238b7c66457b7bc46e49777a5e7870080d9ede890955d4",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/LeftFP_ElasticRibCuff.asset",
+    "sha256": "72c964d4cfc0cb163a88b7278439fa66028a0a57a8431f4b6c07667d31959e63",
+    "bytes": 116009,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/LeftFP_ElasticRibCuff.asset.meta",
+    "sha256": "aa8f93df32dfde38a7d1e8d255faf656499ec268f95a3f52e6fc91303dc9e923",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/LeftFP_Sleeve_ElbowTopology.asset",
+    "sha256": "aece5b3224934b1f8e6946994078d985c952ee9817fd150b49478681702ccaa6",
+    "bytes": 424787,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/LeftFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "3246c5bf240f3a397fbb9796b7c18dc952c02b338fe75c2839ed9ee1e933f6e1",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/LeftHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "d488a988fa099a234152bd5f0892448df38d6698da6c4e08bce0551882b3e754",
+    "bytes": 527157,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/LeftHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "d67da7e4258afbd322cff5d68dc149a48f74f6e5545c232d556db365e613887b",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/LeftHand_Grip.anim",
+    "sha256": "5de929fff2a8e490c68cd4d27219b9998609234bb26d606519f64b27f7a5f580",
+    "bytes": 13517,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/LeftHand_Grip.anim.meta",
+    "sha256": "755eccaeb3365e30f28bce3d354e2605026ab313696f88dc9c47f4c3b6360ac8",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/LeftHand_Reach.anim",
+    "sha256": "5805839941f05ae880ba7893dafd48a5714001fa135db98ab1afb65ca752cb27",
+    "bytes": 13553,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/LeftHand_Reach.anim.meta",
+    "sha256": "5f7bc1263ffec2b3846d4e269b87d46b135d30014f7890f771960fda2edebde7",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/LeftHand_Relax.anim",
+    "sha256": "b8a21c50367a0cfeffffa2e21103700e5f81b2b38f51c5102a0c7546f4204f0e",
+    "bytes": 13443,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/LeftHand_Relax.anim.meta",
+    "sha256": "21d69d1fc1880b26bd0f17e6f63dbfa7c8d926a6f25da08f6362368621d25a08",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Ribbed_Cuffs_And_Hem.asset",
+    "sha256": "21335a179426fcda0525c5b6be98c58daa3a772e0feebe34d113c87ed30980c9",
+    "bytes": 469133,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Ribbed_Cuffs_And_Hem.asset.meta",
+    "sha256": "a39dada537839bde0344ac6cfb080802ee063b43f61295f426f4bb8110399745",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RightFP_ElasticRibCuff.asset",
+    "sha256": "7f0755cd487afb2ff25b318ab1b7ff841dc51a09c6ecee078413ddb0a099fb37",
+    "bytes": 116011,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RightFP_ElasticRibCuff.asset.meta",
+    "sha256": "c72014258d2a06ca33548a2bca845f26b7f2b7f3c97fcdea988d90626a1247ab",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RightFP_Sleeve_ElbowTopology.asset",
+    "sha256": "415f276fda633facedfcfc40f8c2378fe33dd8eb5537697ecbda568dfa03d084",
+    "bytes": 424604,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RightFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "fb5c1cedaf6879cbe6c27516e7591d6a01765b5680bd39a9fab7b23cc727a97f",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RightHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "79b28e569554ca66ddf2adfd45f46e4548a22d57e9d30daf208c817b9abe5b69",
+    "bytes": 521149,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RightHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "ea956a1c0b0edd41cef43899fa3af9a8d075a7b46908003acc24aa259785fcd0",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RightHand_Grip.anim",
+    "sha256": "371bb317e2b713dc288ed7f852c0511b63b0d1d6a3edc05fae6b88bba20bda85",
+    "bytes": 13518,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RightHand_Grip.anim.meta",
+    "sha256": "8f54259b30a6106a860d32eaccfabcdf0211f1cc38d63cef508122f25933ec97",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RightHand_Reach.anim",
+    "sha256": "e34caf8af9286c404c8e22c78e0f0e6ffc7d243d82aa59432965dce2ca3494f5",
+    "bytes": 13554,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RightHand_Reach.anim.meta",
+    "sha256": "3ebf2dd651bf25a49bbc3b9e65745ff4700a8ec61650ba9e5e0c6c9be8bfebb9",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RightHand_Relax.anim",
+    "sha256": "2fce1c05d03d98976c36361de1b16b2cee3107dd4f30e9fdb1de6d3755b0fe97",
+    "bytes": 13444,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RightHand_Relax.anim.meta",
+    "sha256": "fad73d7093734cf5be356ad6cce7aa8ca10c9b9055914ae34ba9dbb09eb20fff",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RubberSole.mat",
+    "sha256": "eee9f0e5efb262dbfbee36fe330e309a46acb98853f704ce842e1ea0512fc97c",
+    "bytes": 3856,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/RubberSole.mat.meta",
+    "sha256": "c195f3bc3c70e297295811b89bafef0f93900780fd3bde944c3c3ecca1c556a4",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/SageCotton.mat",
+    "sha256": "c7a1573f1d394ae9634b60d151c421b131858d5d9ffcffd16c271ca7f9a11353",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/SageCotton.mat.meta",
+    "sha256": "ee8992618c29382a7cea37a1f79db59d4aa679bf68e3f71c349e23af4f3232e0",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/SageRib.mat",
+    "sha256": "8fba587de031907852e0a8c2adf69c80d255e3541f2024d75d535e085a49e804",
+    "bytes": 3853,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/SageRib.mat.meta",
+    "sha256": "ee901307e766920ce50a62691282df9fb89b1649057fcf7b35ade501314aa6ba",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/SandCargo.mat",
+    "sha256": "53fd16c9324026676892aa13f354288ec2372121ab25edfa8fadaabf53c9fc27",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/SandCargo.mat.meta",
+    "sha256": "68a074d5f74886320cac99f0a6ae519f36c5dc5ee732437037848f7e1f553df6",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Sneaker_BlueGreyPanels.asset",
+    "sha256": "73b639c3c67e2baaabb7811494348448d74ff4790b911225a09cf3d4d324f816",
+    "bytes": 222564,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Sneaker_BlueGreyPanels.asset.meta",
+    "sha256": "cf97bcfe6456bc7a2db20fde00ba6ab9ded3875dc84d0549f9cac8b265086210",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Sneaker_Laces.asset",
+    "sha256": "9420900bb042f6c298e421f6bad293474f4ccec6fcb7c6474aadb94ce0b32c91",
+    "bytes": 69617,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Sneaker_Laces.asset.meta",
+    "sha256": "fa6ce4815c755c46dbaf3cf9687d9240254d612b6f4097e679e798c1c7fe95b5",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Sneaker_RubberSoles.asset",
+    "sha256": "29e456432d4afbe85bdb849af8740f052b767408694aa94ac9b1411fc2637739",
+    "bytes": 370013,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Sneaker_RubberSoles.asset.meta",
+    "sha256": "f1e6320e9a02d367a3b0d6078a32e3ce78a80afef3d7435802b264f9b7e6662e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Sneaker_SculptedUpper.asset",
+    "sha256": "7f2063b44b26a0ef41ca665059f72a84b6feb4f7635cd37668d70e3727c1396c",
+    "bytes": 435430,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Sneaker_SculptedUpper.asset.meta",
+    "sha256": "984f6472ddcf3aafca13ace2e56317e95ccb83c28f6b45ff8e307d8672214a5f",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/SoftBrownHair.mat",
+    "sha256": "c497fbae536c6b6c80ed0723087389f0baf7a817fc61193c33dac076923d03e7",
+    "bytes": 3859,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/SoftBrownHair.mat.meta",
+    "sha256": "be7ca91514ef5125339e39c325fcfba4f554993cb1e46f77535d95c4e266251c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Tshirt.asset",
+    "sha256": "16b1e39434852f9bc0cf30842cdd882c2becb8d490732c142ce15cad53573ad8",
+    "bytes": 276990,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/Tshirt.asset.meta",
+    "sha256": "76c51d731e6fa510d7092d98b7d74ea8166f83e9b8269fdde8e8b726c83e6257",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/WarmDarkEyes.mat",
+    "sha256": "c6b783669ec466bdb98356b8b608cd0cc5dd3cef05dad8598107bd0225215185",
+    "bytes": 3860,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/WarmDarkEyes.mat.meta",
+    "sha256": "99fee4bb79794f3c718184fc5ddd26b1ee735edf2214e5d6a4515aaeb4861c63",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/WarmSkin.mat",
+    "sha256": "1550c06ecc777577ad397b3911a857ab3450cdbe4a5328b696e3825b52ce03e6",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV4/WarmSkin.mat.meta",
+    "sha256": "90215420b6ab35b81706648ce299253afd86c43ab9de56b962b2cf1e24a6a136",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/BlueGreyPanels.mat",
+    "sha256": "8db71ffa47159e61d16c77b0c1b83605f73ff425407d81c62acea96b5b679a34",
+    "bytes": 3856,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/BlueGreyPanels.mat.meta",
+    "sha256": "34956428cdd4ed8cad210e4649ef713084a25c0f0e80145a7cdef86229a04f31",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Carry.anim",
+    "sha256": "326ca61f49c5ae84d9c165778f7cf66f02955d9c2ffaf418ae6ae60b3bdd3027",
+    "bytes": 11832,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Carry.anim.meta",
+    "sha256": "60f9ae4bcacadba2d36c16cb4bcb8078f097a08c2e9cc5a7f32fc7006d60ed8c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Deliver.anim",
+    "sha256": "1537ca46f27fe3fab53f89779cd4f84b13d5ae1f5edd9c331c14df13239d4bff",
+    "bytes": 12465,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Deliver.anim.meta",
+    "sha256": "388e20592e152759d0d7aa945b96e5eefb23699ebeea90f6bf3ffe25827f4f5a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Idle.anim",
+    "sha256": "952ad2c9d8f7ecc9b9191726b4839f512f4159eae3c2af12663b6aa064950f99",
+    "bytes": 12437,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Idle.anim.meta",
+    "sha256": "99a93636fb292563238c6e50aa44ab61b482f523154a8e04088c265945d9e829",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Jump.anim",
+    "sha256": "673fa7978c5a9b7e15ce26fab0b8f989ec88c71f3bf15213ee492c0ae99e621f",
+    "bytes": 12456,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Jump.anim.meta",
+    "sha256": "ed72c47d10669c3957a707db4decacb9b00e4ae61a3efc70e262c5963f14be3f",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Reach.anim",
+    "sha256": "db6db2c2c4636a5155712264b456fc222a0e47fdb168ac3201d251ed41b3b282",
+    "bytes": 12463,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Reach.anim.meta",
+    "sha256": "c71687c95a192f0233d10e3e00623de5da24019d9ab3df3ff9342cf7eb01f4da",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Run.anim",
+    "sha256": "7d652415e1366c983de3908af06041d9d1a800d36b55ea97a58509c46a4c587a",
+    "bytes": 17532,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Run.anim.meta",
+    "sha256": "89f2b7a571001a0e4cd76438be7432935d4307bc0b348a4552f39dda0fab8c35",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Stop.anim",
+    "sha256": "33a27e0b0fbff450078d352dc3a080ea2d89894738e269993fd9c5740fbb155c",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Stop.anim.meta",
+    "sha256": "46f3aebab2ed1eff7511ccaa65e174e1cd40a0bdf9b7b36d800f0274968ed774",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Turn.anim",
+    "sha256": "7a7f82ff2933bf256495046aa5781f192a5dabbc710dab8099a22b82a613ca21",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Turn.anim.meta",
+    "sha256": "3728224af3926e5e359a350751aa942f5c0cca1d37ffa7c632f58814592aeb29",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Walk.anim",
+    "sha256": "9b95d8b5f601e81ed9e28149f79c7963a3a203b3fa9543ee81272c2c798f3146",
+    "bytes": 17513,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Body_Walk.anim.meta",
+    "sha256": "abfe8dce2b010535d3e5253430fac6272946fdae0ee817fb8cda71543b8cd7bc",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Brows_And_Smile.asset",
+    "sha256": "22a5b0de4d4d8f21e7a0dcdd58d7fab8303d2a9a082177f117b73e3c4b0dd25d",
+    "bytes": 49898,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Brows_And_Smile.asset.meta",
+    "sha256": "2ad007690f29d6e2a59e21e05159207e25db7d9ad4ddafbdf64ff4f655272942",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/CargoPants_Continuous_Hips_And_Knees.asset",
+    "sha256": "77eae10d8fcbde556558fe3164982169ff3261cddb5a56dcc80cf05e8e1f0644",
+    "bytes": 717432,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/CargoPants_Continuous_Hips_And_Knees.asset.meta",
+    "sha256": "6cf95691a9a2a53599b8ace35998e97a73c0626c467790fdcafde75ca06478e2",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/CargoPocket_Flaps.asset",
+    "sha256": "7eeb8104ac6cdb9a0595d72305cb84d615cdaf8d9b123975e8dc07ef5dc6d820",
+    "bytes": 350643,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/CargoPocket_Flaps.asset.meta",
+    "sha256": "9a4dd70659dc02d38b5ff32de93fcb348100f145ebbeff623dc5b856e3177ba2",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/ChalkSneaker.mat",
+    "sha256": "ab3e77e57bf7ba5101c5ec9f03cdcd6113d7a8d31585294dcc805b77bfb49152",
+    "bytes": 3858,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/ChalkSneaker.mat.meta",
+    "sha256": "341e945d1c9e81d48f40be9a208d32655174960246222954e72d66b2f028ef96",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/EyeCream.mat",
+    "sha256": "75f3a55e021b317ff4b4c99e177cb85236484146ebf5dcb41e0b6ddccacb90b3",
+    "bytes": 3853,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/EyeCream.mat.meta",
+    "sha256": "9572135850125995e9272ba42378e944d177edb61fa0d370d3106c254712ccf8",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Eyes.asset",
+    "sha256": "dbcae1fca76cd4603f17beb3c320a8a57758c1705fe302f48ae5225c492dc708",
+    "bytes": 33210,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Eyes.asset.meta",
+    "sha256": "eb5225b7604d5e098f1e8652c991be9b3a502011ed40f10a4a93553cf3165d95",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/EyeSurface.asset",
+    "sha256": "12a01c1581752d1b4eccb560a0b449de777595e553e302409b4de479653d747d",
+    "bytes": 52302,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/EyeSurface.asset.meta",
+    "sha256": "8a8b83b6a9dafb8b2b35720bd3d36c8ccdda29a5efc83bc4a93c97950d95a7e3",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Face_Neck_Ears_Continuous.asset",
+    "sha256": "e6e0aa262f1f2021ae8e5b2fea55d12442003b9521abf7bd1810d7a4d001fc19",
+    "bytes": 627249,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Face_Neck_Ears_Continuous.asset.meta",
+    "sha256": "e6e8cca5eaaffcf50d457e5c0d3e4bb2077fbd377352206662656e64e5443fa4",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Hair_Swept_Clumps.asset",
+    "sha256": "c1074699bdb3bdfd3aad2bc5259938063ebe278a9bfbca1f1fa9419904571804",
+    "bytes": 792822,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Hair_Swept_Clumps.asset.meta",
+    "sha256": "c98ac3b59f82291fbd7cdbb877d10f196354ed0784d8a4cc679bb6a134830089",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/HeroFPLeftArm.prefab",
+    "sha256": "6f25e8a6c7ea768e91d52ecc58527f1c041f104896ba36105056818343c7a05e",
+    "bytes": 35278,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/HeroFPLeftArm.prefab.meta",
+    "sha256": "48f0c91af9b735a70eff36a5a6efb98ff65d2f2f47f79082d7f05d216a6ee619",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/HeroFPRightArm.prefab",
+    "sha256": "fa5f711424a1de4ff68dc9e7f16c6ac7b5cfda52e9dd9256c152e3023e0e13ac",
+    "bytes": 35267,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/HeroFPRightArm.prefab.meta",
+    "sha256": "9136013b543a759b027694b7ab8d1c446ec5af55bcb8820c8f67811e10800a7b",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/HeroFullBody.prefab",
+    "sha256": "4e60329bdbaab8e40fe15e3a88963d0273798579ba6c9a13235ebf17274485fb",
+    "bytes": 79680,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/HeroFullBody.prefab.meta",
+    "sha256": "db4fda14b0e336165f6b6f399a57d6daa7c956e97a462c94f986be64164bc1a0",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/HeroGenericAvatar.asset",
+    "sha256": "cc7289fe213df4a54c9e6ddd23a60738d9ebf53cd19b5166804aceda36877faf",
+    "bytes": 40534,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/HeroGenericAvatar.asset.meta",
+    "sha256": "bd803b8247071b7497560f5f83483174644489bb55d4c0446bae354ed9b93ba7",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/HeroLocomotion.controller",
+    "sha256": "2237c705bcee20fcc737291808e7421bd104454e4729d7a3d67d4b6a499bdac5",
+    "bytes": 8363,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/HeroLocomotion.controller.meta",
+    "sha256": "cc0ecaad91b13311b74afe815c271a6e9df163954eed5cd43b5b936b1c3933de",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Hoodie_Continuous_Shoulders_Elbows.asset",
+    "sha256": "0b9829c2bd316e3731286d893d95bc59e0a16874818555317281b80511b07187",
+    "bytes": 740159,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Hoodie_Continuous_Shoulders_Elbows.asset.meta",
+    "sha256": "897388687eb1f03a91733b4bb7c9b44786608311fe775b5b66635cd1f7fa8402",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Hood_Cords_And_ZipEdges.asset",
+    "sha256": "85a470e9c435f38a3bcdd0afe473ad6d0ba2cd42c2f10f323c76c7d5d5667d1a",
+    "bytes": 71109,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Hood_Cords_And_ZipEdges.asset.meta",
+    "sha256": "7c95d8d3b14798afcfadd1643b9edfaead9e87b84bdca1d9d9ef625e347b9e7c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Hood_Folded_Cloth.asset",
+    "sha256": "e21d72cb810120213711aa05ffb20e20df6b1a9794c53ad4bf04b5b44ce7a3eb",
+    "bytes": 227798,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Hood_Folded_Cloth.asset.meta",
+    "sha256": "ef2908051b0700515fb907d4492a99dc3fda4321de71fff94ab2e1deb287cc61",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/IvoryTshirt.mat",
+    "sha256": "edeffb3142620ed6e8d6628dbcaf2a9648edc7b80db01e503abb806a2b2b30be",
+    "bytes": 3856,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/IvoryTshirt.mat.meta",
+    "sha256": "6264810e3929c0ff9eaa437c5fd4930db51084f53682a26ada6d9fa74d068a43",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/LeftFP_ElasticRibCuff.asset",
+    "sha256": "72c964d4cfc0cb163a88b7278439fa66028a0a57a8431f4b6c07667d31959e63",
+    "bytes": 116009,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/LeftFP_ElasticRibCuff.asset.meta",
+    "sha256": "2cb9bae95a65e692d5fa6451893040d7fcc82cfb92b220271d945d107851eaf6",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/LeftFP_Sleeve_ElbowTopology.asset",
+    "sha256": "aece5b3224934b1f8e6946994078d985c952ee9817fd150b49478681702ccaa6",
+    "bytes": 424787,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/LeftFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "f668d1ea450576340f96af30e657f012a18ee7635bef5f170e3b75bd2240017c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/LeftHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "d488a988fa099a234152bd5f0892448df38d6698da6c4e08bce0551882b3e754",
+    "bytes": 527157,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/LeftHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "a67a83d9b09e526e3fdefed6c44ab0dbf9d4ad93847f980846eee17aaf6f22a7",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/LeftHand_Grip.anim",
+    "sha256": "0774f753fdb1c69db438523bcc7ead9a73c19e3db25271e41737d0ad6f67f292",
+    "bytes": 17058,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/LeftHand_Grip.anim.meta",
+    "sha256": "f296a161864ca13d45a41e6d2f20cb5ad6f1ca2b237d9de8b1b464a99741ca09",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/LeftHand_Reach.anim",
+    "sha256": "f570c39116be6d7ca261272d63abec1e18a439d1020884f62f644a0645bee193",
+    "bytes": 17141,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/LeftHand_Reach.anim.meta",
+    "sha256": "8483a007eb80451ed1a93fffea81d2c4228e5746e2ad5d50db6911170cc6002b",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/LeftHand_Relax.anim",
+    "sha256": "27106ff34d9a19a08dccceaa678397741e6f2e985fd54acb36f968a3987893d3",
+    "bytes": 15215,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/LeftHand_Relax.anim.meta",
+    "sha256": "02c58b0801fb8ce545e70d6682d6c8e0ef88fa360686ab814add50ac98d77357",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Ribbed_Cuffs_And_Hem.asset",
+    "sha256": "8c77832359c3dd73a972713bdc7765c2b25af695ce5168772e72f5aea1b7bdff",
+    "bytes": 448117,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Ribbed_Cuffs_And_Hem.asset.meta",
+    "sha256": "d51bda710520f95ef1dc08133654eacc21782649cd1fc3f2152d6e42dfbf4d38",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RightFP_ElasticRibCuff.asset",
+    "sha256": "7f0755cd487afb2ff25b318ab1b7ff841dc51a09c6ecee078413ddb0a099fb37",
+    "bytes": 116011,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RightFP_ElasticRibCuff.asset.meta",
+    "sha256": "54fcf04cddf5b1f3bd04787fe0dd00624c19dc055644dbad12717924065a0731",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RightFP_Sleeve_ElbowTopology.asset",
+    "sha256": "415f276fda633facedfcfc40f8c2378fe33dd8eb5537697ecbda568dfa03d084",
+    "bytes": 424604,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RightFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "50d0879c6674233ee45b29322e44737a2789baaea3f3cce4a4d96b9f506e0914",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RightHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "79b28e569554ca66ddf2adfd45f46e4548a22d57e9d30daf208c817b9abe5b69",
+    "bytes": 521149,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RightHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "987a0286369af763a2dde714eec3d856f11a316fa7d55b08605950035225d409",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RightHand_Grip.anim",
+    "sha256": "3e0a00e929ca90b15b512e8070d2b7a2ab5aecfd5f7c537e44cf9b9f125bfc7d",
+    "bytes": 17044,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RightHand_Grip.anim.meta",
+    "sha256": "d146d3d1c66da01019de264cb1ea2e9da40427a679360d59791551c49f2568e8",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RightHand_Reach.anim",
+    "sha256": "79f3ce35778db53aaaee04b8b2bf92d28cc03b89e6472ac06b9bf826c154dac5",
+    "bytes": 17127,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RightHand_Reach.anim.meta",
+    "sha256": "abe62f2cc1c2fa80c4cf580f3c7dacf9316d776c77a8fc623942fee586c51b60",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RightHand_Relax.anim",
+    "sha256": "ff5255c2e560bad704264e8db14849f597078526758ea4d2cc40491e59d4b73e",
+    "bytes": 15218,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RightHand_Relax.anim.meta",
+    "sha256": "e2d438a3d308f37960b06b73955eec5907ebaf7ac43523c2d3bfdf6c771bf4e8",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RubberSole.mat",
+    "sha256": "d315699545613288dfd9db6fde78ce19d04fd4b6ea7d11d7d7a43e25a3d42bc3",
+    "bytes": 3856,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/RubberSole.mat.meta",
+    "sha256": "3593ec1f33e66270cd81b3bb9c5852778d07b674633c6d94cba9471c86d5db29",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/SageCotton.mat",
+    "sha256": "2fc1cf1f3f4dfb8cd831ad41823b23117512d75dd0251818458484ef19479360",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/SageCotton.mat.meta",
+    "sha256": "aefdad0f84bd04310fc77589a341b4247a59b64a916ce73f3cc216e5934accdc",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/SageRib.mat",
+    "sha256": "c1d1983ba1efcd5477ab2208aaf2a1797598eea4f900b0dc7d91d8fa1b376c24",
+    "bytes": 3853,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/SageRib.mat.meta",
+    "sha256": "9a67b7d333ec63ef5a02f970212e543ec0423901a1899038078997b77ccf7ce8",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/SandCargo.mat",
+    "sha256": "19553dbcbb81b3087962779f2e156d962877b685149ecd00672389bd7d82de43",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/SandCargo.mat.meta",
+    "sha256": "96c94aca8267bf688090fffeada1948c00697bb846775afc3ceae1586e0a6ce7",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Sneaker_BlueGreyPanels.asset",
+    "sha256": "7f9ae8c923cbdb64803e7677adc0d16d4be907ecaf07dc3a2421c8d3e07dbdfe",
+    "bytes": 222562,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Sneaker_BlueGreyPanels.asset.meta",
+    "sha256": "0229c85c831ad85bc126508088a56c2c373995f50bba092f97bb829ef5e75092",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Sneaker_Laces.asset",
+    "sha256": "0945dac827f9e10ab8abbebbf7ce78eee8c83b271f0c5df9f1432f3f7935a6b0",
+    "bytes": 69635,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Sneaker_Laces.asset.meta",
+    "sha256": "735e4ccf9925ff06d242e00181e1da3dc045f2afea1d361bb7d8e6d7ed2368cc",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Sneaker_RubberSoles.asset",
+    "sha256": "bd8f03d4d2f93d8250ff18c7c21c7dbba128b1cd5d202a9d594d679c4022ebd8",
+    "bytes": 370011,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Sneaker_RubberSoles.asset.meta",
+    "sha256": "024dfeb0d4d4cc1132abe522eca5ecbdab21a1423efdc9555401207ca65a9f75",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Sneaker_SculptedUpper.asset",
+    "sha256": "6f4438f7e452dfcdf990a3261b0df1e3621b5b2c74b0f6690a52525df104f529",
+    "bytes": 470677,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Sneaker_SculptedUpper.asset.meta",
+    "sha256": "4b59423d135d0e58173c25b9fbbf52b85d9fbd4920645a7e1e460ed4c9b059b3",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/SoftBrownHair.mat",
+    "sha256": "fdfe11fa0b0a5570364255575aed4f813a9ea085a4a8638ed2f8d6416b903d12",
+    "bytes": 3858,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/SoftBrownHair.mat.meta",
+    "sha256": "343b3d83a2d4c66398f2c611c8371034c3bd07928e7279515f51288822fec8b0",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Tshirt.asset",
+    "sha256": "991b56e2d5b3d9d644ddb5ba8a36631df7445807c8794452f89d6115b51ce142",
+    "bytes": 260015,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/Tshirt.asset.meta",
+    "sha256": "600652d81ed2b9d8626d5cf11366dea202e0e3679086a19d9e5cbc608a14a1a3",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/WarmDarkEyes.mat",
+    "sha256": "58280100762c72bef5a0cf443b8889fc61da7ad805d3e31c23d5431da362e03a",
+    "bytes": 3861,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/WarmDarkEyes.mat.meta",
+    "sha256": "3b02d13f948aad7ddbddfec6149ef1cbd7e78140f54d474c14211e54ce5932a2",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/WarmSkin.mat",
+    "sha256": "63a1301268b92ab81148b5f6a1dc6cdd3cbaf3ed0443321f2047278b12ce8b2d",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV5/WarmSkin.mat.meta",
+    "sha256": "59c7a751a79a39e046f67ac09b8c4ca04f30f5ba678d489be577dfa58e0cf22a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/BlueGreyPanels.mat",
+    "sha256": "2e04c32e7e1306747f9bc4ec16c2d53c9dfa219d1373014e7300bab05b0d46c8",
+    "bytes": 3857,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/BlueGreyPanels.mat.meta",
+    "sha256": "c74d4228f9371ec6fb865c6f20f987fa0ed7fbd45671dd9182476ab390437994",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Carry.anim",
+    "sha256": "326ca61f49c5ae84d9c165778f7cf66f02955d9c2ffaf418ae6ae60b3bdd3027",
+    "bytes": 11832,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Carry.anim.meta",
+    "sha256": "1657066cd86a22bd658e38210974ef020c3b4532d8ac79c92652af033b65f55d",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Deliver.anim",
+    "sha256": "1537ca46f27fe3fab53f89779cd4f84b13d5ae1f5edd9c331c14df13239d4bff",
+    "bytes": 12465,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Deliver.anim.meta",
+    "sha256": "6a9e16319a374837282744c0d5c3a9ee3d4b7263f7560147b4f311b377162d06",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Idle.anim",
+    "sha256": "952ad2c9d8f7ecc9b9191726b4839f512f4159eae3c2af12663b6aa064950f99",
+    "bytes": 12437,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Idle.anim.meta",
+    "sha256": "bb6316253b7970d05595f92285df99df7e0e1ba5b8576370b77fab4c1d2d96ce",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Jump.anim",
+    "sha256": "673fa7978c5a9b7e15ce26fab0b8f989ec88c71f3bf15213ee492c0ae99e621f",
+    "bytes": 12456,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Jump.anim.meta",
+    "sha256": "8b85be86b3d226f578679b9c70a36dcdd3a83a15b04050cc6eca08c7fa068cac",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Reach.anim",
+    "sha256": "db6db2c2c4636a5155712264b456fc222a0e47fdb168ac3201d251ed41b3b282",
+    "bytes": 12463,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Reach.anim.meta",
+    "sha256": "bafd50eff7360074370df15442921501dafe347c599f8f13073b8905a6bdebd3",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Run.anim",
+    "sha256": "7d652415e1366c983de3908af06041d9d1a800d36b55ea97a58509c46a4c587a",
+    "bytes": 17532,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Run.anim.meta",
+    "sha256": "7f95abf3f5cd1e9984eda2769e83cf703f34ec5c1c2c9bdeba9672ef9e0a5146",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Stop.anim",
+    "sha256": "33a27e0b0fbff450078d352dc3a080ea2d89894738e269993fd9c5740fbb155c",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Stop.anim.meta",
+    "sha256": "00ee1233dbc76e38c1e886aada4ac00b072544ea0863d72f08c9e4dd46dc9320",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Turn.anim",
+    "sha256": "7a7f82ff2933bf256495046aa5781f192a5dabbc710dab8099a22b82a613ca21",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Turn.anim.meta",
+    "sha256": "cc70b834b7069d7c65923aa415de59840d0bb1cf46f64f39161a0c9dd8f47d6e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Walk.anim",
+    "sha256": "9b95d8b5f601e81ed9e28149f79c7963a3a203b3fa9543ee81272c2c798f3146",
+    "bytes": 17513,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Body_Walk.anim.meta",
+    "sha256": "09f721240b99dd765228e58f32ade428b94a25d7af397d24d9acbdce9cf94c18",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Brows_And_Smile.asset",
+    "sha256": "535b707c339e4526df385963a2020be42c3e1d20c6977034d9f8d55d5bb23dcd",
+    "bytes": 49900,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Brows_And_Smile.asset.meta",
+    "sha256": "cc1c03fae7ac55018d1b62198bfc5a86fda80e65e49fafb3332a31559fd54fba",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/CargoPants_Continuous_Hips_And_Knees.asset",
+    "sha256": "77eae10d8fcbde556558fe3164982169ff3261cddb5a56dcc80cf05e8e1f0644",
+    "bytes": 717432,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/CargoPants_Continuous_Hips_And_Knees.asset.meta",
+    "sha256": "a776e5f1d09fddf476658eaf09f7b8fb2facf650e0e80125deb39011ec9be390",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/CargoPocket_Flaps.asset",
+    "sha256": "7eeb8104ac6cdb9a0595d72305cb84d615cdaf8d9b123975e8dc07ef5dc6d820",
+    "bytes": 350643,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/CargoPocket_Flaps.asset.meta",
+    "sha256": "6aa8a0893d87e58c63eb1135a2701a9aa0c7b68c2ef20b1d68ca8534a0142f3c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/ChalkSneaker.mat",
+    "sha256": "d72969c9d441a4e7bee135340a8e303df9dcba1c275e00319cff3973bb79b103",
+    "bytes": 3859,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/ChalkSneaker.mat.meta",
+    "sha256": "3a46c59782d662325d8a6c2acb0f16e4bcdc36ed345962f89288224f174d4037",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/EyeCream.mat",
+    "sha256": "c82b7b2cd374a7a6e5d4eced5d3ce7500a250549350eb43bfa7253e56ffb6d5c",
+    "bytes": 3852,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/EyeCream.mat.meta",
+    "sha256": "8f712be691713c659fcdff30930cdc16eab39007320cfe4285f602ac044fe91e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Eyes.asset",
+    "sha256": "b0515b3d2b94362ab8868497b6408ed1155ade935178408af9a8dd6f2ccdcef9",
+    "bytes": 37817,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Eyes.asset.meta",
+    "sha256": "fbef41d9001b859652aba3b5ae030ed7fbd88c1344edd8d6dd0374772ed11ed6",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/EyeSurface.asset",
+    "sha256": "12a01c1581752d1b4eccb560a0b449de777595e553e302409b4de479653d747d",
+    "bytes": 52302,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/EyeSurface.asset.meta",
+    "sha256": "bb577953261cffbb26ebe044704e38316b4ca0df3f8f8750871605e7f507dbf2",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Face_Neck_Ears_Continuous.asset",
+    "sha256": "e6e0aa262f1f2021ae8e5b2fea55d12442003b9521abf7bd1810d7a4d001fc19",
+    "bytes": 627249,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Face_Neck_Ears_Continuous.asset.meta",
+    "sha256": "13771e9b5bd2e58d9ffe94f81a925d537db0a7e6096808d54fe98df38df6ab6f",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Hair_Swept_Clumps.asset",
+    "sha256": "8df6c38c092a177968a3ff9fa9e89f68b4e706ae427b9b8981c99738f24bbe80",
+    "bytes": 1028633,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Hair_Swept_Clumps.asset.meta",
+    "sha256": "fc695d9993ec0fff2c0a15ce07d622bce1623e4c223fefdf40e61b84661aa68c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/HeroFPLeftArm.prefab",
+    "sha256": "8bf0544be43c2aed40eb1021b46644ede43f6fda743321910a898efc232851d1",
+    "bytes": 35229,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/HeroFPLeftArm.prefab.meta",
+    "sha256": "cc0222a10e86848d9253a58b22ecce6eb3c69587b638304bca2afa4e03836a8f",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/HeroFPRightArm.prefab",
+    "sha256": "d40bb447092455b4d619eb0aff39346e69854e213296de8f73b709b098f8ce46",
+    "bytes": 35261,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/HeroFPRightArm.prefab.meta",
+    "sha256": "e43446ed00ae347b7155adaf29c30ed7ee4e0ac9ede7cbc5cd20c3c6f8ab4b3f",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/HeroFullBody.prefab",
+    "sha256": "7a4b4973324a3919f18061ee2fb69c95dd2fb634259a8a94b9b2236f4e5ed991",
+    "bytes": 79613,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/HeroFullBody.prefab.meta",
+    "sha256": "7c6b1dc63b1467e65a799089b328ccb6b4c8d99593128cb398eff4c6fa721569",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/HeroGenericAvatar.asset",
+    "sha256": "cc7289fe213df4a54c9e6ddd23a60738d9ebf53cd19b5166804aceda36877faf",
+    "bytes": 40534,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/HeroGenericAvatar.asset.meta",
+    "sha256": "6dce808c4e542ab25f4fc7c7c73dbeec8f914188e9b103fef715c7690df919ad",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/HeroLocomotion.controller",
+    "sha256": "cb787181fc7953906f4242afe3778f628bed5ada87a778483d01c9eb28372261",
+    "bytes": 8357,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/HeroLocomotion.controller.meta",
+    "sha256": "9cdfddcc9f5f7cddc8b5bccc75b4d4b8e0de01200358f1d19a4c799bcce841d4",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Hoodie_Continuous_Shoulders_Elbows.asset",
+    "sha256": "0b9829c2bd316e3731286d893d95bc59e0a16874818555317281b80511b07187",
+    "bytes": 740159,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Hoodie_Continuous_Shoulders_Elbows.asset.meta",
+    "sha256": "d659676d093296da1b888e1cdbf12d0e0888f95e15eb228c0e652748d11e6ed3",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Hood_Cords_And_ZipEdges.asset",
+    "sha256": "85a470e9c435f38a3bcdd0afe473ad6d0ba2cd42c2f10f323c76c7d5d5667d1a",
+    "bytes": 71109,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Hood_Cords_And_ZipEdges.asset.meta",
+    "sha256": "a7a71ecae158dadb024491e3c7944f151a9143ada3dedf205b2bb485c2209f48",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Hood_Folded_Cloth.asset",
+    "sha256": "e21d72cb810120213711aa05ffb20e20df6b1a9794c53ad4bf04b5b44ce7a3eb",
+    "bytes": 227798,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Hood_Folded_Cloth.asset.meta",
+    "sha256": "969a9d85b52c92364979fc08eb8a659806abf737986b4f1109ae0d1ae7900c33",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/IvoryTshirt.mat",
+    "sha256": "9fcedb62b34a2a1b31405dab19e9b2cde33b5d7adfbaad0521978ca202acd093",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/IvoryTshirt.mat.meta",
+    "sha256": "e3ee1a77e1e1473c36b6b1378988cc4b8739d65356a3f54de403cec4ac2e3777",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/LeftFP_ElasticRibCuff.asset",
+    "sha256": "72c964d4cfc0cb163a88b7278439fa66028a0a57a8431f4b6c07667d31959e63",
+    "bytes": 116009,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/LeftFP_ElasticRibCuff.asset.meta",
+    "sha256": "540755f3751d58bd9be3e2338350882b92754bf73e1d3c406308c4a5253a507c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/LeftFP_Sleeve_ElbowTopology.asset",
+    "sha256": "aece5b3224934b1f8e6946994078d985c952ee9817fd150b49478681702ccaa6",
+    "bytes": 424787,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/LeftFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "c85bf9c2742e653e885fb5720e04dc95e36a0922652651986972c8b24aa9eb96",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/LeftHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "d488a988fa099a234152bd5f0892448df38d6698da6c4e08bce0551882b3e754",
+    "bytes": 527157,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/LeftHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "f2c8ae5e3acfb065a8d65ac3e787a28cbbc28e4f34bee32bec5ef0e2667a5f18",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/LeftHand_Grip.anim",
+    "sha256": "0774f753fdb1c69db438523bcc7ead9a73c19e3db25271e41737d0ad6f67f292",
+    "bytes": 17058,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/LeftHand_Grip.anim.meta",
+    "sha256": "68a40718a50a3c905eaf10e9b4d7544bc7e73fa65b6b0e55120b3e5b579db0a3",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/LeftHand_Reach.anim",
+    "sha256": "f570c39116be6d7ca261272d63abec1e18a439d1020884f62f644a0645bee193",
+    "bytes": 17141,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/LeftHand_Reach.anim.meta",
+    "sha256": "cb2395f22484e80e78fd10424bf02866fb3e93df136835d1c975b038bc72e261",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/LeftHand_Relax.anim",
+    "sha256": "27106ff34d9a19a08dccceaa678397741e6f2e985fd54acb36f968a3987893d3",
+    "bytes": 15215,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/LeftHand_Relax.anim.meta",
+    "sha256": "8d69b8766d0f46636bedf4e00739519bca0f3baeeb0a1489f4b8d61d6364e229",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Ribbed_Cuffs_And_Hem.asset",
+    "sha256": "8c77832359c3dd73a972713bdc7765c2b25af695ce5168772e72f5aea1b7bdff",
+    "bytes": 448117,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Ribbed_Cuffs_And_Hem.asset.meta",
+    "sha256": "04080565fc0bf189b3e4658bb765f5a804a44fae12ee241dd51dbe6de3edcaaf",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RightFP_ElasticRibCuff.asset",
+    "sha256": "7f0755cd487afb2ff25b318ab1b7ff841dc51a09c6ecee078413ddb0a099fb37",
+    "bytes": 116011,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RightFP_ElasticRibCuff.asset.meta",
+    "sha256": "90db50390561e30042d370ae16d1a22267e7d7acbba2e056840f9e211c512c23",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RightFP_Sleeve_ElbowTopology.asset",
+    "sha256": "415f276fda633facedfcfc40f8c2378fe33dd8eb5537697ecbda568dfa03d084",
+    "bytes": 424604,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RightFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "30e4b4fc8ef0a8229c77c4ff563205edb364f803ede4e7dc0fa022f08ec1d724",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RightHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "79b28e569554ca66ddf2adfd45f46e4548a22d57e9d30daf208c817b9abe5b69",
+    "bytes": 521149,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RightHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "a5197070fd35db60ef21a46d497dd6b8eda744cefab19700e39f4b41a98e3066",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RightHand_Grip.anim",
+    "sha256": "3e0a00e929ca90b15b512e8070d2b7a2ab5aecfd5f7c537e44cf9b9f125bfc7d",
+    "bytes": 17044,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RightHand_Grip.anim.meta",
+    "sha256": "a0ffb1c8f2eb15e664e531be1159812868eb9bec58b9dac1be65f160141afb96",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RightHand_Reach.anim",
+    "sha256": "79f3ce35778db53aaaee04b8b2bf92d28cc03b89e6472ac06b9bf826c154dac5",
+    "bytes": 17127,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RightHand_Reach.anim.meta",
+    "sha256": "5d00737cf61ec849164a449209ab9e3863fe9f9cfc48c4e2269ddb7509b9cb7e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RightHand_Relax.anim",
+    "sha256": "ff5255c2e560bad704264e8db14849f597078526758ea4d2cc40491e59d4b73e",
+    "bytes": 15218,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RightHand_Relax.anim.meta",
+    "sha256": "29036ffbeb490357c96177dadc89ff72e245fc2c41a9d7f16e3b52b7af6ecc62",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RubberSole.mat",
+    "sha256": "1eaa6060c7bd161f1a704d63e1f6d9e22913dee10c9a14a74fb787e4fa837b14",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/RubberSole.mat.meta",
+    "sha256": "372ebc16454ea6021d8a7f4bc6008a6ccafa8096aafeccc6052bf05c9e327c26",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/SageCotton.mat",
+    "sha256": "c887f6c069594bc4349912b51ee34b93ce41281995e0960692b2befb5b3d46a4",
+    "bytes": 3852,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/SageCotton.mat.meta",
+    "sha256": "a7b13d589479b3ed65c815c383f11a44270a2dc147b396dfe2deca8da7d3ba61",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/SageRib.mat",
+    "sha256": "41d2748a69caf345f5403edc55716b51eea2c0d3ceb11918e4cef7d49bc63e6a",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/SageRib.mat.meta",
+    "sha256": "99e67be5116dda7e9857f07ecc169597d3166c5116ef2b045726c17277938e41",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/SandCargo.mat",
+    "sha256": "d87441534aaa4982eac23caefa19d4e20e3842c044b47e1447d6e581d6eb0b5c",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/SandCargo.mat.meta",
+    "sha256": "dce1d569655154602436292496f85df14ecd4003187baeb07e8b23beae2623f4",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Sneaker_BlueGreyPanels.asset",
+    "sha256": "7f9ae8c923cbdb64803e7677adc0d16d4be907ecaf07dc3a2421c8d3e07dbdfe",
+    "bytes": 222562,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Sneaker_BlueGreyPanels.asset.meta",
+    "sha256": "92ebd011fcd3db38c9eb91ee96aea9c3417fba8be65f2e8169a2de0d417da11e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Sneaker_Laces.asset",
+    "sha256": "0945dac827f9e10ab8abbebbf7ce78eee8c83b271f0c5df9f1432f3f7935a6b0",
+    "bytes": 69635,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Sneaker_Laces.asset.meta",
+    "sha256": "bb3c5a93890821fadac01709cc2bacebf21339c965f2223f03fa778bb1f38daf",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Sneaker_RubberSoles.asset",
+    "sha256": "bd8f03d4d2f93d8250ff18c7c21c7dbba128b1cd5d202a9d594d679c4022ebd8",
+    "bytes": 370011,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Sneaker_RubberSoles.asset.meta",
+    "sha256": "32390d993cd0359a68c89dbf64a96d898bc61c310eb8b4f4a99214caef848c96",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Sneaker_SculptedUpper.asset",
+    "sha256": "6f4438f7e452dfcdf990a3261b0df1e3621b5b2c74b0f6690a52525df104f529",
+    "bytes": 470677,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Sneaker_SculptedUpper.asset.meta",
+    "sha256": "4c3c1a3e53b9a57012d1f7c046859a61056d6d39290a40f4cf5656f90ce20d7a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/SoftBrownHair.mat",
+    "sha256": "27fb614432148a3d6a9d7737dec487fdca3597bc1b12d3a3e73c1bc35f6b9f71",
+    "bytes": 3858,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/SoftBrownHair.mat.meta",
+    "sha256": "e875223da0795e17a72c51245ed50a4505ad0a4777117107047bc99bf5c80bbc",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Tshirt.asset",
+    "sha256": "991b56e2d5b3d9d644ddb5ba8a36631df7445807c8794452f89d6115b51ce142",
+    "bytes": 260015,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/Tshirt.asset.meta",
+    "sha256": "e83dddb83333eafdedbc768f80b827e8d1f49831a65cf375282892f5b8ca6602",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/WarmDarkEyes.mat",
+    "sha256": "66f26ef4d639174d07fc22a28dac2c3bf95af7cf61ef50895f72007cd967ec19",
+    "bytes": 3859,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/WarmDarkEyes.mat.meta",
+    "sha256": "ad67d985d274cbd503b7db5c9d34d9d163fd92b8a77346b4be4195b5f628c87d",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/WarmSkin.mat",
+    "sha256": "8b941ed5964d752f5abf6d25ff97c596485b2b4539153c105f72e7748f570867",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV6/WarmSkin.mat.meta",
+    "sha256": "cb124cdd469266cebfb6b2b49fde576f5f55bb4c2750b7ff574875a17362a201",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/BlueGreyPanels.mat",
+    "sha256": "e9f5ae32b0a57bfd70df840f0740b8e37fc09f638ac817f24cb9f1701e319e25",
+    "bytes": 3856,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/BlueGreyPanels.mat.meta",
+    "sha256": "ab36980ae85d89ae803cfa98b7c44158a35254803adac949afb95ca5eefb9fcb",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Carry.anim",
+    "sha256": "326ca61f49c5ae84d9c165778f7cf66f02955d9c2ffaf418ae6ae60b3bdd3027",
+    "bytes": 11832,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Carry.anim.meta",
+    "sha256": "c3e91622675405db83a0a8453f92750e294a057d14f115c9055044a2082b1b9a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Deliver.anim",
+    "sha256": "1537ca46f27fe3fab53f89779cd4f84b13d5ae1f5edd9c331c14df13239d4bff",
+    "bytes": 12465,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Deliver.anim.meta",
+    "sha256": "823f8f30b02c5b0bd13c4e7caba36ce337566b382a5e90f154cb3de49c74298f",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Idle.anim",
+    "sha256": "952ad2c9d8f7ecc9b9191726b4839f512f4159eae3c2af12663b6aa064950f99",
+    "bytes": 12437,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Idle.anim.meta",
+    "sha256": "61be9a8bc4f3945df0a8a59a7613be910024ca515b31b2b1ead5ae0acaf60a03",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Jump.anim",
+    "sha256": "673fa7978c5a9b7e15ce26fab0b8f989ec88c71f3bf15213ee492c0ae99e621f",
+    "bytes": 12456,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Jump.anim.meta",
+    "sha256": "35b3fb21ea6d5eb740ddbffb0ce085ad5f1f0dc8c7c188aad2753c0906edfd52",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Reach.anim",
+    "sha256": "db6db2c2c4636a5155712264b456fc222a0e47fdb168ac3201d251ed41b3b282",
+    "bytes": 12463,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Reach.anim.meta",
+    "sha256": "e8497affab4561ca3e03e99e98d46f0d7a899abf78a2411977709fdee321a111",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Run.anim",
+    "sha256": "7d652415e1366c983de3908af06041d9d1a800d36b55ea97a58509c46a4c587a",
+    "bytes": 17532,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Run.anim.meta",
+    "sha256": "ce0f9040741ae8377dea93cf4f64430d307feae73e7bdc58dce93ccd8505ddcc",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Stop.anim",
+    "sha256": "33a27e0b0fbff450078d352dc3a080ea2d89894738e269993fd9c5740fbb155c",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Stop.anim.meta",
+    "sha256": "732fd0fe27840a1994c25075469a01f3ff5eeea8859bd844bf23724367355c66",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Turn.anim",
+    "sha256": "7a7f82ff2933bf256495046aa5781f192a5dabbc710dab8099a22b82a613ca21",
+    "bytes": 12453,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Turn.anim.meta",
+    "sha256": "ec0fa692575ed81c7f9063e53a7f98757c4df4ad3a2c0c9cb4c7d22847f0bc37",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Walk.anim",
+    "sha256": "9b95d8b5f601e81ed9e28149f79c7963a3a203b3fa9543ee81272c2c798f3146",
+    "bytes": 17513,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Body_Walk.anim.meta",
+    "sha256": "ca31d71912bb9bcf19fcd6c7b01db328f0c94b4745029131c21545eee35a21f8",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Brows_And_Smile.asset",
+    "sha256": "535b707c339e4526df385963a2020be42c3e1d20c6977034d9f8d55d5bb23dcd",
+    "bytes": 49900,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Brows_And_Smile.asset.meta",
+    "sha256": "35355a54d676862cd0a3b5e4dabaa6866bb5801486b638d453e92fc498bb4ebb",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/CargoPants_Continuous_Hips_And_Knees.asset",
+    "sha256": "77eae10d8fcbde556558fe3164982169ff3261cddb5a56dcc80cf05e8e1f0644",
+    "bytes": 717432,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/CargoPants_Continuous_Hips_And_Knees.asset.meta",
+    "sha256": "0575f82af8fc8f39ff7541d3a94e758a7e6d7616979943cb46ade3028a762ca3",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/CargoPocket_Flaps.asset",
+    "sha256": "7eeb8104ac6cdb9a0595d72305cb84d615cdaf8d9b123975e8dc07ef5dc6d820",
+    "bytes": 350643,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/CargoPocket_Flaps.asset.meta",
+    "sha256": "d12322da308a9227c0705278011fb17d9a9b329824b94d1319f2fc168151271c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/ChalkSneaker.mat",
+    "sha256": "a5fc3b7a5162b8e33824cf5313c977441e025412ab92580befaa7ee5912481a3",
+    "bytes": 3858,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/ChalkSneaker.mat.meta",
+    "sha256": "fee351ca94871de310c4d41229373f1b8532470bcdc26c82500ab4338288139a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/EyeCream.mat",
+    "sha256": "c738e3a5a5a0aca6eba56544019f03ce2534c40b29e84838463a46c386a767bf",
+    "bytes": 3852,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/EyeCream.mat.meta",
+    "sha256": "9b7a2c597664b813ea3a2542f3aacfa830f3289150e575ed5f1857b61d0cfb61",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Eyes.asset",
+    "sha256": "b0515b3d2b94362ab8868497b6408ed1155ade935178408af9a8dd6f2ccdcef9",
+    "bytes": 37817,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Eyes.asset.meta",
+    "sha256": "51173bc48e15ba6f6dbdc5009921d6df3c8f5e0e4efce1f531515856e14741cd",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/EyeSurface.asset",
+    "sha256": "12a01c1581752d1b4eccb560a0b449de777595e553e302409b4de479653d747d",
+    "bytes": 52302,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/EyeSurface.asset.meta",
+    "sha256": "600682ef994b8e393620238f293db14c50b0aeb794fee0f427cfac399c009bc4",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Face_Neck_Ears_Continuous.asset",
+    "sha256": "e6e0aa262f1f2021ae8e5b2fea55d12442003b9521abf7bd1810d7a4d001fc19",
+    "bytes": 627249,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Face_Neck_Ears_Continuous.asset.meta",
+    "sha256": "fb441cbfb2b1667850bde13f317a70aad2538895b78660d087dacd027a4c7ad2",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Hair_Swept_Clumps.asset",
+    "sha256": "1c8e8dccd2ffe9e72e061512b682fa0e8c909b07d554a20eee042b25f0285b1b",
+    "bytes": 1028636,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Hair_Swept_Clumps.asset.meta",
+    "sha256": "f7328ed95b5e045223ea336da2fd674814da3fee8edd4d961721321cc79e9afa",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/HeroFPLeftArm.prefab",
+    "sha256": "b6724e215d2c77739ce788dc60857e25fc214f6289419011f006189544ea7138",
+    "bytes": 35265,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/HeroFPLeftArm.prefab.meta",
+    "sha256": "2b219e36b8064a9275f50d52c584ac056e8f83945c7373905063fd35591c163d",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/HeroFPRightArm.prefab",
+    "sha256": "9f338fa40ccf11294ea7179a9c92d0fcbbfa8b5146b50c83eeabbed48a1cec5e",
+    "bytes": 35269,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/HeroFPRightArm.prefab.meta",
+    "sha256": "4fa352fc5190715c778cec312f7243faac04fcf523fe32406bb512a028fd9da2",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/HeroFullBody.prefab",
+    "sha256": "881b8b105a4b9fe5ea8e487e334ae21558ab95a07bda393074114621ad8b9e42",
+    "bytes": 79656,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/HeroFullBody.prefab.meta",
+    "sha256": "9676dd997da8d028f0724a07a6cab95efadcd76d09b9fe71a157f5b3f0a4cbcb",
+    "bytes": 154,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/HeroGenericAvatar.asset",
+    "sha256": "cc7289fe213df4a54c9e6ddd23a60738d9ebf53cd19b5166804aceda36877faf",
+    "bytes": 40534,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/HeroGenericAvatar.asset.meta",
+    "sha256": "73b29536e858c6479dca0275f1444f7f709b252779a4a650e19b4b5484d6c5e9",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/HeroLocomotion.controller",
+    "sha256": "7034896d453ef3cc5aae1298d8215c9b2dd837ceef8f8c62f84095c0f3483b9c",
+    "bytes": 8361,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/HeroLocomotion.controller.meta",
+    "sha256": "d31e98fbd2c232fe5916a7818faaf2316a90b2c2caf88154ba2292ab30819778",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Hoodie_Continuous_Shoulders_Elbows.asset",
+    "sha256": "0b9829c2bd316e3731286d893d95bc59e0a16874818555317281b80511b07187",
+    "bytes": 740159,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Hoodie_Continuous_Shoulders_Elbows.asset.meta",
+    "sha256": "de91adf515e5ceae157a900ac8fb3ac43ed2900f93380afb26611628d5ffc8d5",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Hood_Cords_And_ZipEdges.asset",
+    "sha256": "85a470e9c435f38a3bcdd0afe473ad6d0ba2cd42c2f10f323c76c7d5d5667d1a",
+    "bytes": 71109,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Hood_Cords_And_ZipEdges.asset.meta",
+    "sha256": "e3d1ced4994940ef240177066c22e7fd3bfaef2371e2c7a80d604f787a97a243",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Hood_Folded_Cloth.asset",
+    "sha256": "e21d72cb810120213711aa05ffb20e20df6b1a9794c53ad4bf04b5b44ce7a3eb",
+    "bytes": 227798,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Hood_Folded_Cloth.asset.meta",
+    "sha256": "1f8d601f1f87586a52cedb614ffbf10fd7d03ba7b4779f310c4a0828f7a5edac",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/IvoryTshirt.mat",
+    "sha256": "9d3ec6e18c6230433f7b4a2ddae468ce7aa74307222989b1ef370bdedd4d3506",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/IvoryTshirt.mat.meta",
+    "sha256": "961d4d5c03787154fe4f20d80733be0c74665dc2dc33a8661055bd3b7a77bff6",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/LeftFP_ElasticRibCuff.asset",
+    "sha256": "72c964d4cfc0cb163a88b7278439fa66028a0a57a8431f4b6c07667d31959e63",
+    "bytes": 116009,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/LeftFP_ElasticRibCuff.asset.meta",
+    "sha256": "f2d8f5c79524f730c89220b88a83b4fd6af7a18e67fa5c18f59257f550ff0050",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/LeftFP_Sleeve_ElbowTopology.asset",
+    "sha256": "aece5b3224934b1f8e6946994078d985c952ee9817fd150b49478681702ccaa6",
+    "bytes": 424787,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/LeftFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "6d914918b8633a915dca165a5f7007f16f11cdb8775fd6fb84ce631f80f035b8",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/LeftHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "d488a988fa099a234152bd5f0892448df38d6698da6c4e08bce0551882b3e754",
+    "bytes": 527157,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/LeftHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "3482ca62d9af06986cf1c36d54c33ca8b6ce30cf65a7da06b264234169cb6f18",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/LeftHand_Grip.anim",
+    "sha256": "0774f753fdb1c69db438523bcc7ead9a73c19e3db25271e41737d0ad6f67f292",
+    "bytes": 17058,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/LeftHand_Grip.anim.meta",
+    "sha256": "be46de4d93f01f3aea115f79a88b3503dc96ec6db614306a698b11d064938e1e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/LeftHand_Reach.anim",
+    "sha256": "f570c39116be6d7ca261272d63abec1e18a439d1020884f62f644a0645bee193",
+    "bytes": 17141,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/LeftHand_Reach.anim.meta",
+    "sha256": "e43ed11f3b3294ecddc224c891f7100324826d01cfb1cdebc4c97b8dd3bd1595",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/LeftHand_Relax.anim",
+    "sha256": "27106ff34d9a19a08dccceaa678397741e6f2e985fd54acb36f968a3987893d3",
+    "bytes": 15215,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/LeftHand_Relax.anim.meta",
+    "sha256": "df1faece7ca773c6eb7a38087d4ef88e8b2741692fc6614da7d31a014b744f8d",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Ribbed_Cuffs_And_Hem.asset",
+    "sha256": "8c77832359c3dd73a972713bdc7765c2b25af695ce5168772e72f5aea1b7bdff",
+    "bytes": 448117,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Ribbed_Cuffs_And_Hem.asset.meta",
+    "sha256": "6b41b26dedcd200a1bb6c276e676983a89eb698547593b7f7ec7db99f198d82d",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RightFP_ElasticRibCuff.asset",
+    "sha256": "7f0755cd487afb2ff25b318ab1b7ff841dc51a09c6ecee078413ddb0a099fb37",
+    "bytes": 116011,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RightFP_ElasticRibCuff.asset.meta",
+    "sha256": "6bca28f4e6e773135cd8ce2fc4fc8f44f4f349bdb5d7cfcadaa6ce6db7fd8491",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RightFP_Sleeve_ElbowTopology.asset",
+    "sha256": "415f276fda633facedfcfc40f8c2378fe33dd8eb5537697ecbda568dfa03d084",
+    "bytes": 424604,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RightFP_Sleeve_ElbowTopology.asset.meta",
+    "sha256": "bca4b5c803ab437d771f4743d49dc19a55c7548372ef4bf0669812704c7b0401",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RightHand_ContinuousPalmAndFiveFingers.asset",
+    "sha256": "79b28e569554ca66ddf2adfd45f46e4548a22d57e9d30daf208c817b9abe5b69",
+    "bytes": 521149,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RightHand_ContinuousPalmAndFiveFingers.asset.meta",
+    "sha256": "4f48ce2580dfc41b1ac0bc90f616d8be06ab66e32504c2bbb87964b96eb76ca2",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RightHand_Grip.anim",
+    "sha256": "3e0a00e929ca90b15b512e8070d2b7a2ab5aecfd5f7c537e44cf9b9f125bfc7d",
+    "bytes": 17044,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RightHand_Grip.anim.meta",
+    "sha256": "f4396664e198c13eed10c03179ce3bd24e16e410f149ba8eeabac2d062109b33",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RightHand_Reach.anim",
+    "sha256": "79f3ce35778db53aaaee04b8b2bf92d28cc03b89e6472ac06b9bf826c154dac5",
+    "bytes": 17127,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RightHand_Reach.anim.meta",
+    "sha256": "0a35a459598db2661172d347a88f106c6ca1ecc6d1300b98c0b91bb1bf763824",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RightHand_Relax.anim",
+    "sha256": "ff5255c2e560bad704264e8db14849f597078526758ea4d2cc40491e59d4b73e",
+    "bytes": 15218,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RightHand_Relax.anim.meta",
+    "sha256": "cf75a7469810024eb56d4ab08fc6b40bfca26b13be495296bf0d35c8aa542578",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RubberSole.mat",
+    "sha256": "f332f9d9425ca0a10dee6f3744a56d5720e5848db0557d82b0755c2d2cf58c45",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/RubberSole.mat.meta",
+    "sha256": "b3662a5d936c8f293cd5be71a862a36fe0dcf55873148e96464cbdaf8101d2e4",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/SageCotton.mat",
+    "sha256": "2b59b6e43b6e66b96a766379006ac3f79cf4056a031a9a3fcb12e585daedcf13",
+    "bytes": 3853,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/SageCotton.mat.meta",
+    "sha256": "4b3353194c09d66ce7c43ce77a8d980c7c927df64ae6259e39cca96b6bf60eec",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/SageRib.mat",
+    "sha256": "9df12d1faac080fc0ce303cdd707d065619e0e4132a211080cbfc877a0a02e93",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/SageRib.mat.meta",
+    "sha256": "050a92f7ba97293d9e017db1da2d91e2ca2add646ff3adeedcd8887394c4c448",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/SandCargo.mat",
+    "sha256": "f480d148d050479ab06ee8d1320285e4819def29cfbf87dec3f381ee72708d56",
+    "bytes": 3854,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/SandCargo.mat.meta",
+    "sha256": "f1f5a65b5685810a02173e1ce8e40ac53251c12498aba154062b5c549b20808c",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Sneaker_BlueGreyPanels.asset",
+    "sha256": "7f9ae8c923cbdb64803e7677adc0d16d4be907ecaf07dc3a2421c8d3e07dbdfe",
+    "bytes": 222562,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Sneaker_BlueGreyPanels.asset.meta",
+    "sha256": "a53d6cff49d2a58db29680dde0ce8a5512a085ab26db0ed28bd78169475e812a",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Sneaker_Laces.asset",
+    "sha256": "0945dac827f9e10ab8abbebbf7ce78eee8c83b271f0c5df9f1432f3f7935a6b0",
+    "bytes": 69635,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Sneaker_Laces.asset.meta",
+    "sha256": "56e531ff6cd1a6e49783cafbf431f79f5379c592c19035aa447532300be7f954",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Sneaker_RubberSoles.asset",
+    "sha256": "bd8f03d4d2f93d8250ff18c7c21c7dbba128b1cd5d202a9d594d679c4022ebd8",
+    "bytes": 370011,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Sneaker_RubberSoles.asset.meta",
+    "sha256": "7b7be91200955d358a5d0823ccdda2a913340b9990ecbcf259189a8d9ceeca84",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Sneaker_SculptedUpper.asset",
+    "sha256": "6f4438f7e452dfcdf990a3261b0df1e3621b5b2c74b0f6690a52525df104f529",
+    "bytes": 470677,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Sneaker_SculptedUpper.asset.meta",
+    "sha256": "256874d51a81443c2dfe36649b7537989631b05b59a03992bb6c3e29e8685ac9",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/SoftBrownHair.mat",
+    "sha256": "074e878ae45207f9f2fd0106b787b6135c2cd0336d45833af720053b663ec5fd",
+    "bytes": 3858,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/SoftBrownHair.mat.meta",
+    "sha256": "42270355a317ebf04fc31201ebff6f8ddaa82b5351275021ff884ad4b6039e4e",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Tshirt.asset",
+    "sha256": "991b56e2d5b3d9d644ddb5ba8a36631df7445807c8794452f89d6115b51ce142",
+    "bytes": 260015,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/Tshirt.asset.meta",
+    "sha256": "e00273c8700e586d0132341b596ea7f04e0e7123bb556643f8a6ca422bd28845",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/WarmDarkEyes.mat",
+    "sha256": "fb8795f24d1c48507646753d79dbe9eaea156e1bfd27c69392a1e0d2d7020997",
+    "bytes": 3860,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/WarmDarkEyes.mat.meta",
+    "sha256": "d60454b16166a64f8c3fb3c0b473da1ece2a2d788a446378b7f5a711ac7fbaed",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/WarmSkin.mat",
+    "sha256": "3d18f8f40b3415547e349449ca96063e216b649da7e2c9776ec0dbe13af8d11f",
+    "bytes": 3855,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/GeneratedV7/WarmSkin.mat.meta",
+    "sha256": "9ef5bdab6e0a72544c8e7bdbf6a5f39bac05a2152794887077907614bac16994",
+    "bytes": 188,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Resources/HeroResources.asset",
+    "sha256": "635a5e1bc9f0775276fc29a2d3608e68be40b360af245e2d0e506f138922047a",
+    "bytes": 749,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Resources/HeroResources.asset.meta",
+    "sha256": "9b67cfedbdd697a90e6b0c866e1c46275387156fc9782bc00fb0a69eab6c9917",
+    "bytes": 189,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Runtime/HeroAcceptance.cs",
+    "sha256": "c70f00fb1d03002e837396a6f87a81080908a04ca9dca65641c137a1f1df44ab",
+    "bytes": 7440,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Runtime/HeroAcceptance.cs.meta",
+    "sha256": "1fda39fc4ecc819587e92e7d732c959ab2d52201bab3c7d5b7c41ccf0d1e3eaf",
+    "bytes": 59,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Runtime/HeroBodyRig.cs",
+    "sha256": "3868e74bc99c9c5b6f000830d69e996701da9d5f4584729068663d12313b67b7",
+    "bytes": 890,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Runtime/HeroBodyRig.cs.meta",
+    "sha256": "2dd97afa5d3a89154b49736382616a92da8cd46af84b6e17169bde47fdb9c505",
+    "bytes": 59,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Runtime/HeroHandRig.cs",
+    "sha256": "13fdfe46808f2892f3b9c4e6d4139e1b46437cbbc46a74234e56c778093ccb22",
+    "bytes": 1657,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Runtime/HeroHandRig.cs.meta",
+    "sha256": "43aac5b86f6ac93dc365d497da78355926b19c647cfd4ba44a615a23dcb6bfdf",
+    "bytes": 59,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Runtime/HeroResources.cs",
+    "sha256": "4e8ad4418540cc1086e43a426d8ab9f33f2e2c981a7d992cafe6b8f274f2d56e",
+    "bytes": 211,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Runtime/HeroResources.cs.meta",
+    "sha256": "05bb519abaf64fe52eaac1e7c588e0aacb6cdd2be58c98c1b300f2e5b83a87bc",
+    "bytes": 59,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Scenes/ForagingHero.unity",
+    "sha256": "6f1b63e26f13afdd541c6e23129a5b309194ff0318e57cb5b1fafefe1c4c07a8",
+    "bytes": 3928067,
+    "status": "added"
+  },
+  {
+    "path": "Assets/CharacterRemaster/Scenes/ForagingHero.unity.meta",
+    "sha256": "45588ebaf44ea71069d853686c4fc03b4afd7e6119f2cff2b67b5b9af3ea8f0a",
+    "bytes": 155,
+    "status": "added"
+  }
+]

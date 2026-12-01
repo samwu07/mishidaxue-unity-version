@@ -1,0 +1,42 @@
+# Unity generated and local state
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/frames/
+
+# Packaged players and local archive exports
+[Bb]uilds/
+*.zip
+*.unitypackage
+CharacterRemasterDelivery/*.mp4
+
+# Local editor and OS files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.suo
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Build logs and Python cache
+*.log
+__pycache__/
+*.py[cod]
+
+# Binary demo archives
+Recordings/PickupDemoPhase1/
+CharacterRemasterDelivery/Regression/
+CharacterRemasterDelivery/Before/觅食大学-原可运行版.zip
+CharacterRemasterDelivery/Before/
+CharacterRemasterDelivery/Acceptance/frames/
+Tools/__pycache__/
+CharacterRemasterDelivery/Before/
+CharacterRemasterDelivery/Regression/
