@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5f744f1d04eef8429ca3af93ced1abb, type: 3}
   m_Name: HeroResources
   m_EditorClassIdentifier: Assembly-CSharp::Foraging.Character.HeroResources
-  fullBody: {fileID: 4369504472111007815, guid: 5ee986b54e4a09f4dacaaf7afda4cb19, type: 3}
-  leftArm: {fileID: 3544189059578660032, guid: 7dfa451bc062af54ab13f03cd2ed2d3e, type: 3}
-  rightArm: {fileID: 2933647200330966033, guid: 364f6b925a43ee043ba855955003eb95, type: 3}
-  version: sage-campus-07
+  fullBody: {fileID: 6103948480651823721, guid: 733690b177a23444995b3b124f2ee19d, type: 3}
+  leftArm: {fileID: 1334596633607778923, guid: aeeee0434c26db149ab41a8552237626, type: 3}
+  rightArm: {fileID: 5793489509184414260, guid: 166979e496cd76445aaa8ec79a810cc7, type: 3}
+  version: sage-campus-21

@@ -8,7 +8,9 @@
 [Rr]ecordings/frames/
 
 # Packaged players and local archive exports
-[Bb]uilds/
+/[Bb]uilds/*
+!/Builds/Windows/
+/Builds/Windows/*_BurstDebugInformation_DoNotShip/
 *.zip
 *.unitypackage
 CharacterRemasterDelivery/*.mp4
@@ -40,3 +42,8 @@ CharacterRemasterDelivery/Acceptance/frames/
 Tools/__pycache__/
 CharacterRemasterDelivery/Before/
 CharacterRemasterDelivery/Regression/
+CharacterRemasterDelivery/Acceptance/frames/
+Tools/__pycache__/
+Recordings/*.mp4
+CharacterRemasterDelivery/Regression/
+CharacterRemasterDelivery/Before/

@@ -14,6 +14,7 @@ namespace Foraging {
         public string phase="menu";
         public int selectedDifficulty=1;
         public bool externalControl,help,phone,advert,classroom;
+        public bool ThirdPersonViewActive { get; set; }
         public string verificationSavePath;
         public int phoneApp=-1,phoneOrder=-1;
         public int currentRack=-1,selectedHand=-1,selectedHandle,draftA=-1,draftB=-1;
@@ -25,9 +26,10 @@ namespace Foraging {
         readonly Dictionary<int,Transform> rackBags=new Dictionary<int,Transform>();
         readonly Dictionary<int,LineRenderer[]> rackStraps=new Dictionary<int,LineRenderer[]>();
         Transform bagRoot;
+        const float MaxDownwardPitch=65f;
         float yaw=180,pitch=4,vertical,openingTime,adTime;
         Vector3 velocity;
-        float rackYaw,rackPitch;
+        Vector3 eyePosition;
         bool syncRequired,adChecked;
         AudioSource sound;
         readonly Dictionary<int,AudioClip> tones=new Dictionary<int,AudioClip>();
@@ -45,17 +47,31 @@ namespace Foraging {
             bagRoot=new GameObject("Live takeout bags").transform;sound=gameObject.AddComponent<AudioSource>();
             BuildHands();BuildRain();Cursor.lockState=CursorLockMode.None;Cursor.visible=true;
         }
-        void Start(){view.transform.position=new Vector3(-.6f,2.8f,7.6f);view.transform.LookAt(new Vector3(0,1.5f,-1.5f));}
+        static readonly Vector3 ShiftStart = new Vector3(0,.08f,5.2f);
+        void Start(){ResetShiftView();}
+        void ResetShiftView(){
+            Teleport(ShiftStart);
+            yaw=180;pitch=4;
+            RestoreCamera();
+        }
         public void StartShift(bool advance=false,bool skipOpening=false) {
             foreach(var a in actors.ToArray())RemoveActor(a);actors.Clear();ResetCarry();
             foreach(var t in rackBags.Values)if(t)Destroy(t.gameObject);rackBags.Clear();rackStraps.Clear();
-            model.Start(selectedDifficulty,advance);syncRequired=true;phone=help=advert=classroom=false;currentRack=-1;draft=null;selectedHand=-1;
+            model.Start(selectedDifficulty,advance);viewedOrders.Clear();syncRequired=true;phone=help=advert=classroom=false;currentRack=-1;draft=null;selectedHand=-1;
             catTimer=3;actorTimer=5;openingTime=0;phase=skipOpening?"playing":"opening";
+            ResetShiftView();
             if(skipOpening)StartPlaying();else {Unlock();Toast("跨寝好友群：哥，救一下！午饭还在楼下！");Tone(680);}
         }
-        public void StartPlaying() {phase="playing";Teleport(new Vector3(0,.08f,5.2f));yaw=180;pitch=4;RestoreCamera();if(!externalControl)Lock();Toast("按 Tab 查群聊；靠近 A / B / C 架按 E，选手后挂齐两个提手。");}
+        public void StartPlaying() {phase="playing";if(!externalControl)Lock();Toast("按 Tab 打开手机查看订单。");}
         public void Teleport(Vector3 pos){controller.enabled=false;player.position=pos;controller.enabled=true;velocity=Vector3.zero;vertical=0;}
-        void RestoreCamera(){player.rotation=Quaternion.Euler(0,yaw,0);view.transform.localPosition=new Vector3(0,1.67f,0);view.transform.localRotation=Quaternion.Euler(pitch,0,0);}
+        void RestoreCamera(){
+            player.rotation=Quaternion.Euler(0,yaw,0);
+            view.transform.localPosition=eyePosition;
+            view.transform.localRotation=Quaternion.Euler(pitch,0,0);
+        }
+        void ApplyLook(float horizontal,float verticalLook){
+            Look(yaw+horizontal,pitch+verticalLook);
+        }
         public void Toast(string text){notice=text;noticeUntil=Time.unscaledTime+4;}
         public void Tone(int hz) {
             if(!sound)return;
@@ -64,14 +80,17 @@ namespace Foraging {
         }
         void Update() {
             float dt=Mathf.Min(Time.deltaTime,.05f);
-            if(phase=="opening") {Opening(dt);if(!externalControl&&(Input.GetKeyDown(KeyCode.Space)||Input.GetKeyDown(KeyCode.Escape)))StartPlaying();}
-            if(phase=="playing") {
+            if(phase=="opening") {
+                openingTime+=dt;
+                if(openingTime>=13f||(!externalControl&&(Input.GetKeyDown(KeyCode.Space)||Input.GetKeyDown(KeyCode.Escape))))StartPlaying();
+            } else if(phase=="playing") {
                 if(draft!=null&&draft.status!="held"&&draft.status!="rack"){draft=null;draftA=draftB=-1;Toast("这袋被拿走了，先退出货架追回外卖。");}
                 if(!TimerPaused){model.Tick(dt);UpdateActors(dt);}
                 if(model.settled){phase="settled";phone=false;currentRack=-1;draft=null;Unlock();Save();}
-                if(!externalControl)InputStep(dt);
-                if(!Modal&&!externalControl)Move(dt);
-                if(IsRack)RackCamera(dt);
+                bool wasModal=Modal;
+                if(!externalControl&&phase=="playing")InputStep();
+                if(!Modal&&!wasModal&&!externalControl)Move(dt);
+                if(IsRack)RackLook(dt);
                 if(!IsRack&&Vector2.Distance(new Vector2(player.position.x,player.position.z),new Vector2(0,7.4f))<2.35f&&model.held.Count>0) {
                     int correct=model.Deliver();Toast(correct>0?$"送达 {correct} 单！+跑腿费，时间延长，连击 ×{model.combo}":"拿错袋了，风评 -1。请仔细核对尾号与贴纸。");
                 }
@@ -81,31 +100,37 @@ namespace Foraging {
             if(syncRequired){SyncBags();syncRequired=false;}
             if(!externalControl&&Input.GetKeyDown(KeyCode.F11))Screen.fullScreen=!Screen.fullScreen;
         }
-        void InputStep(float dt) {
+        void InputStep() {
             if(Input.GetKeyDown(KeyCode.Escape)) {
-                if(advert){advert=false;return;}if(classroom){classroom=false;return;}if(help){help=false;return;}
-                if(IsRack){RequestRackExit();return;}if(phone){SetPhone(false);return;}Unlock();return;
+                if(advert){advert=false;return;}if(classroom){classroom=false;return;}if(help){CloseHelp();return;}
+                if(IsRack){RequestRackExit();return;}
+                if(phone){if(phoneApp==PhoneHome)SetPhone(false);else EnterApp(PhoneHome);return;}
+                Unlock();return;
             }
             if(advert||classroom){if(advert&&(Input.GetKeyDown(KeyCode.W)||Input.GetKeyDown(KeyCode.A)||Input.GetKeyDown(KeyCode.S)||Input.GetKeyDown(KeyCode.D))){advert=false;classroom=true;}return;}
             if(help)return;
-            if(Input.GetKeyDown(KeyCode.Tab)){if(IsRack)Toast("先退出货架，再打开手机。");else SetPhone(!phone);}
+            if(Input.GetKeyDown(KeyCode.Tab)){if(IsRack)Toast("先退出货架，再打开手机。");else SetPhone(!phone);return;}
             if(Input.GetKeyDown(KeyCode.H)&&!phone&&!IsRack){if(Cursor.lockState==CursorLockMode.Locked)Unlock();else Lock();}
             if(IsRack){if(Input.GetKeyDown(KeyCode.E))RequestRackExit();return;}
             if(phone)return;
             if(Input.GetKeyDown(KeyCode.Q)&&model.held.Count>0){var last=model.held.Last();model.Return(last,NearestRack());Toast("已把最近拿起的一袋放回货架。");}
             if(Input.GetKeyDown(KeyCode.E)){int nearest=NearestRack();if(Vector3.Distance(player.position,racks[nearest].position)<4.2f)OpenRack(nearest);else BustFocused();}
             if(Input.GetMouseButtonDown(0)) {if(Cursor.lockState==CursorLockMode.Locked)BustFocused();else {
-                var uiPoint=new Vector2(Input.mousePosition.x/Screen.width*1600,900-Input.mousePosition.y/Screen.height*900);
-                if(!new Rect(1480,165,100,60).Contains(uiPoint)&&!new Rect(20,740,250,140).Contains(uiPoint))Lock();
+                var uiPoint=new Vector2(Input.mousePosition.x,Screen.height-Input.mousePosition.y)/HudScale;
+                if(!PhoneLauncher.Contains(uiPoint))Lock();
             }}
         }
+        // An optional view can take over mouse look and translate movement into its camera frame.
+        partial void CustomizeGameplayMovement(ref Vector2 input, ref bool handlesLook);
         void Move(float dt) {
-            if(Cursor.lockState==CursorLockMode.Locked) {
-                yaw+=Input.GetAxisRaw("Mouse X")*1.35f;pitch=Mathf.Clamp(pitch-Input.GetAxisRaw("Mouse Y")*1.35f,-32,42);
-            }
             float x=(Input.GetKey(KeyCode.D)||Input.GetKey(KeyCode.RightArrow)?1:0)-(Input.GetKey(KeyCode.A)||Input.GetKey(KeyCode.LeftArrow)?1:0);
             float z=(Input.GetKey(KeyCode.W)||Input.GetKey(KeyCode.UpArrow)?1:0)-(Input.GetKey(KeyCode.S)||Input.GetKey(KeyCode.DownArrow)?1:0);
-            MovePlayer(new Vector2(x,z),Input.GetKey(KeyCode.LeftShift),Input.GetKeyDown(KeyCode.Space),dt);
+            var input=new Vector2(x,z);
+            bool handlesLook=false;
+            CustomizeGameplayMovement(ref input,ref handlesLook);
+            if(!handlesLook&&Cursor.lockState==CursorLockMode.Locked)
+                ApplyLook(Input.GetAxisRaw("Mouse X")*1.35f,-Input.GetAxisRaw("Mouse Y")*1.35f);
+            MovePlayer(input,Input.GetKey(KeyCode.LeftShift),Input.GetKeyDown(KeyCode.Space),dt);
         }
         public void MovePlayer(Vector2 input,bool sprint,bool jump,float dt) {
             player.rotation=Quaternion.Euler(0,yaw,0);
@@ -115,18 +140,12 @@ namespace Foraging {
             if(controller.isGrounded){vertical=-2;if(jump)vertical=7.6f;}else vertical-=22*dt;
             controller.Move((velocity+Vector3.up*vertical)*dt);
             var pos=player.position;pos.x=Mathf.Clamp(pos.x,-12.5f,12.5f);pos.z=Mathf.Clamp(pos.z,-8.5f,9.2f);player.position=pos;
-            float bob=velocity.magnitude>.1f?Mathf.Sin(Time.time*(sprint?15:10))*(sprint?.029f:.016f):0;
-            view.transform.localPosition=Vector3.Lerp(view.transform.localPosition,new Vector3(0,1.92f+bob,.14f),1-Mathf.Exp(-17*dt));view.transform.localRotation=Quaternion.Euler(pitch,0,-Input.GetAxisRaw("Mouse X")*.04f);
+            RestoreCamera();
         }
-        public void Look(float y,float p){yaw=y;pitch=p;RestoreCamera();}
-        void Opening(float dt) {
-            openingTime+=dt;
-            Vector3[] points={new Vector3(1.85f,5.5f,17),new Vector3(0,5.8f,19.3f),new Vector3(0,5.8f,21.3f),new Vector3(5.5f,5.92f,21.3f),new Vector3(5.5f,5.92f,20),new Vector3(5.5f,4.17f,16.5f),new Vector3(5.5f,1.92f,12),new Vector3(1.8f,1.92f,11),new Vector3(1.8f,1.92f,8),new Vector3(0,1.92f,5.2f)};
-            float part=Mathf.Max(0,openingTime-2)/11*(points.Length-1);int i=Mathf.Clamp((int)part,0,points.Length-2);float f=Mathf.SmoothStep(0,1,part-i);
-            view.transform.position=Vector3.Lerp(points[i],points[i+1],f);
-            Vector3 aim=openingTime<2?new Vector3(2.8f,5.1f,17):points[i+1]+(i==points.Length-2?Vector3.back*3:Vector3.zero);
-            if((aim-view.transform.position).sqrMagnitude>.01f)view.transform.rotation=Quaternion.Slerp(view.transform.rotation,Quaternion.LookRotation(aim-view.transform.position),dt*4);
-            if(openingTime>=13)StartPlaying();
+        public void Look(float y,float p){
+            yaw=Mathf.Repeat(y,360f);
+            pitch=Mathf.Clamp(p,-75f,MaxDownwardPitch);
+            RestoreCamera();
         }
         public int NearestRack(){int best=0;float distance=float.MaxValue;for(int i=0;i<3;i++){float d=Vector3.Distance(player.position,racks[i].position);if(d<distance){distance=d;best=i;}}return best;}
         public Vector3 SlotPosition(Bag bag)=>racks[bag.rack].TransformPoint(SlotLocal(bag.slot));
@@ -146,10 +165,20 @@ namespace Foraging {
             }
             SyncCarry();
         }
-        public void SetPhone(bool open){phone=open;if(open){phoneApp=-1;phoneOrder=-1;adChecked=false;Unlock();}else if(!externalControl)Lock();}
-        public void EnterApp(int app){phoneApp=app;phoneOrder=-1;if(app>0&&!adChecked){adChecked=true;if(model.difficulty>0&&model.Chance()<.35f){advert=true;adTime=4;}}}
+        public void SetPhone(bool open) {
+            if(open&&(phase!="playing"||IsRack||help||advert||classroom))return;
+            phone=open;
+            ResetPhonePage(PhoneHome);
+            if(open){adChecked=false;velocity=Vector3.zero;Unlock();}
+            else if(!externalControl&&phase=="playing"&&!Modal&&Application.isFocused)Lock();
+        }
+        public void EnterApp(int app) {
+            ResetPhonePage(app);
+            if((app==PhoneYellow||app==PhoneBlue)&&!adChecked){adChecked=true;if(model.difficulty>0&&model.Chance()<.35f){advert=true;adTime=4;}}
+        }
+        void CloseHelp(){help=false;if(!Modal&&!externalControl&&Application.isFocused)Lock();}
         public void OpenRack(int index) {
-            if(index<0||index>2||phase!="playing")return;phone=false;currentRack=index;selectedHand=-1;draft=null;draftA=draftB=-1;selectedHandle=0;confirmRackExit=false;rackYaw=rackPitch=0;Unlock();Toast("先选左手或右手，再选袋，分别把两个提手挂到手指根部。");
+            if(index<0||index>2||phase!="playing")return;phone=false;currentRack=index;selectedHand=-1;draft=null;draftA=draftB=-1;selectedHandle=0;confirmRackExit=false;velocity=Vector3.zero;Unlock();Toast("先选左手或右手，再选袋，分别把两个提手挂到手指根部。");
         }
         public void ChooseHand(int hand) {
             if(hand<0||hand>1)return;
@@ -179,16 +208,20 @@ namespace Foraging {
         }
         public void RequestRackExit(){if(draft!=null&&(draftA<0||draftB<0)){confirmRackExit=true;return;}CloseRack();}
         public void CloseRack(){currentRack=-1;draft=null;selectedHand=-1;confirmRackExit=false;RestoreCamera();if(!externalControl)Lock();}
-        void RackCamera(float dt) {
-            if(!externalControl&&!confirmRackExit){rackYaw+=((Input.GetKey(KeyCode.D)||Input.GetKey(KeyCode.RightArrow)?1:0)-(Input.GetKey(KeyCode.A)||Input.GetKey(KeyCode.LeftArrow)?1:0))*dt*35;rackPitch+=((Input.GetKey(KeyCode.S)||Input.GetKey(KeyCode.DownArrow)?1:0)-(Input.GetKey(KeyCode.W)||Input.GetKey(KeyCode.UpArrow)?1:0))*dt*25;}
-            rackYaw=Mathf.Clamp(rackYaw,-35,35);rackPitch=Mathf.Clamp(rackPitch,-25,25);
-            Vector3 pos=racks[currentRack].TransformPoint(new Vector3(0,1.8f,2.35f));view.transform.position=Vector3.Lerp(view.transform.position,pos,1-Mathf.Exp(-10*dt));
-            Quaternion target=racks[currentRack].rotation*Quaternion.Euler(8+rackPitch,180+rackYaw,0);view.transform.rotation=Quaternion.Slerp(view.transform.rotation,target,1-Mathf.Exp(-10*dt));
+        float LookAxis(KeyCode positive,KeyCode positiveArrow,KeyCode negative,KeyCode negativeArrow){
+            return (Input.GetKey(positive)||Input.GetKey(positiveArrow)?1:0)
+                -(Input.GetKey(negative)||Input.GetKey(negativeArrow)?1:0);
+        }
+        void RackLook(float dt){
+            if(externalControl||confirmRackExit)return;
+            float horizontal=LookAxis(KeyCode.D,KeyCode.RightArrow,KeyCode.A,KeyCode.LeftArrow);
+            float verticalLook=LookAxis(KeyCode.S,KeyCode.DownArrow,KeyCode.W,KeyCode.UpArrow);
+            if(horizontal!=0||verticalLook!=0)ApplyLook(horizontal*35f*dt,verticalLook*25f*dt);
         }
         public void Save(){string json=JsonUtility.ToJson(model.save);if(!string.IsNullOrEmpty(verificationSavePath)){File.WriteAllText(verificationSavePath,json);return;}PlayerPrefs.SetString("foraging_unity_v1",json);PlayerPrefs.Save();}
         void Lock(){Cursor.lockState=CursorLockMode.Locked;Cursor.visible=false;}
         void Unlock(){Cursor.lockState=CursorLockMode.None;Cursor.visible=true;}
         void OnApplicationFocus(bool focus){if(!focus)Unlock();}
-        void OnDestroy(){Cursor.lockState=CursorLockMode.None;Cursor.visible=true;if(rounded)Destroy(rounded);foreach(var clip in tones.Values)if(clip)Destroy(clip);}
+        void OnDestroy(){Cursor.lockState=CursorLockMode.None;Cursor.visible=true;if(rounded)Destroy(rounded);foreach(var clip in tones.Values)if(clip)Destroy(clip);ReleaseHudIcons();}
     }
 }

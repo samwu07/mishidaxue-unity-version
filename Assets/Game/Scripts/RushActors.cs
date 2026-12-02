@@ -121,18 +121,22 @@ namespace Foraging {
                 }
             }
         }
-        Actor FocusedActor() {
+        partial void CustomizeGameplayAim(ref Ray aim, ref bool showReticle);
+        Actor FocusedActor(out bool showReticle) {
+            var aim=new Ray(view.transform.position,view.transform.forward);
+            showReticle=true;
+            CustomizeGameplayAim(ref aim,ref showReticle);
             Actor best=null;float closest=float.MaxValue;
             foreach(var a in actors) {
                 if(a.kind=="guard"||a.state=="flee"||a.state=="leave")continue;
-                Vector3 target=a.root.position+Vector3.up*(a.kind=="cat"?.4f:1.25f),delta=target-view.transform.position;
-                if(delta.magnitude>model.BustRange||Vector3.Dot(delta.normalized,view.transform.forward)<.965f)continue;
+                Vector3 target=a.root.position+Vector3.up*(a.kind=="cat"?.4f:1.25f),delta=target-aim.origin;
+                if(delta.magnitude>model.BustRange||Vector3.Dot(delta.normalized,aim.direction)<.965f)continue;
                 if(delta.magnitude<closest){closest=delta.magnitude;best=a;}
             }
             return best;
         }
         string ActorHint(Actor a)=>a.kind=="cat"?"叼餐大橘":a.kind=="thief"&&(model.save.eagleEye||a.state=="reach"||a.state=="escape")?"可疑黑帽 · 正在盯外卖":a.kind=="student"?"低头核单的同学":"左顾右盼的黑帽同学";
-        void BustFocused(){var actor=FocusedActor();if(actor!=null)BustActor(actor);}
+        void BustFocused(){var actor=FocusedActor(out _);if(actor!=null)BustActor(actor);}
         public bool BustActorById(int id){var a=actors.FirstOrDefault(n=>n.id==id);if(a==null)return false;BustActor(a);return true;}
         void BustActor(Actor a) {
             if(a.state=="flee"||a.state=="leave"||a.kind=="guard")return;

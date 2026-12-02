@@ -87,8 +87,7 @@ public static class PickupDemoBuilder {
         var body=player.AddComponent<CharacterController>();body.height=1.8f;body.center=Vector3.up*.9f;body.radius=.3f;body.skinWidth=.025f;body.stepOffset=.18f;
         var camera=new GameObject("Demo camera").AddComponent<Camera>();camera.tag="MainCamera";camera.transform.SetParent(player.transform,false);camera.transform.localPosition=new Vector3(0,1.67f,0);camera.fieldOfView=66;camera.nearClipPlane=.045f;camera.farClipPlane=50;camera.backgroundColor=Art.C("#d9e2dc");camera.clearFlags=CameraClearFlags.SolidColor;camera.gameObject.AddComponent<AudioListener>();camera.GetUniversalAdditionalCameraData().renderPostProcessing=true;
         var motor=player.AddComponent<PickupMotor>();motor.view=camera;
-        var inspection=new GameObject("Safe rack inspection camera pose").transform;inspection.position=new Vector3(.7f,1.85f,.45f);inspection.rotation=Quaternion.LookRotation(new Vector3(.7f,1.50f,3.5f)-inspection.position);
-        var demo=new GameObject("Independent pickup lifecycle").AddComponent<PickupDemoController>();demo.font=Art.Font;demo.motor=motor;demo.rack=rack;demo.inspectionPose=inspection;
+        var demo=new GameObject("Independent pickup lifecycle").AddComponent<PickupDemoController>();demo.font=Art.Font;demo.motor=motor;demo.rack=rack;
         int sequence=0;foreach(var pair in Art.Meshes)if(!AssetDatabase.Contains(pair.Value))AssetDatabase.CreateAsset(pair.Value,AssetDatabase.GenerateUniqueAssetPath(Generated+"/Mesh-"+(sequence++)+".asset"));
         sequence=0;foreach(var pair in Art.Materials)if(!AssetDatabase.Contains(pair.Value))AssetDatabase.CreateAsset(pair.Value,AssetDatabase.GenerateUniqueAssetPath(Generated+"/Material-"+(sequence++)+".mat"));
         EditorSceneManager.SaveScene(scene,ScenePath);configuredScenes.RemoveAll(s=>s.path==ScenePath);configuredScenes.Add(new EditorBuildSettingsScene(ScenePath,true));EditorBuildSettings.scenes=configuredScenes.ToArray();AssetDatabase.SaveAssets();
@@ -96,7 +95,6 @@ public static class PickupDemoBuilder {
     }
     public static void PolishAndBuild(){
         EditorSceneManager.OpenScene(ScenePath);
-        var demo=UnityEngine.Object.FindFirstObjectByType<PickupDemoController>();demo.inspectionPose.position=new Vector3(.7f,1.85f,.45f);demo.inspectionPose.rotation=Quaternion.LookRotation(new Vector3(.7f,1.5f,3.5f)-demo.inspectionPose.position);
         foreach(var light in UnityEngine.Object.FindObjectsByType<Light>(FindObjectsSortMode.None))if(light.type==LightType.Point)light.intensity=4;
         var profile=UnityEngine.Object.FindFirstObjectByType<Volume>().sharedProfile;if(profile.TryGet<ColorAdjustments>(out var adjust)){adjust.postExposure.Override(-.15f);EditorUtility.SetDirty(profile);}
         EditorSceneManager.MarkSceneDirty(SceneManager.GetActiveScene());EditorSceneManager.SaveOpenScenes();AssetDatabase.SaveAssets();CampusBuilder.Build();

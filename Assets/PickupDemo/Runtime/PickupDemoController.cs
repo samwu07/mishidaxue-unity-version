@@ -5,7 +5,7 @@ namespace Foraging.Pickup {
     public sealed class PickupDemoController : MonoBehaviour {
         public Font font;
         public PickupMotor motor;
-        public Transform rack,inspectionPose;
+        public Transform rack;
         public bool inspecting {get;private set;}
         public PickupBagView selected {get;private set;}
         PickupBagView hovered;
@@ -20,7 +20,11 @@ namespace Foraging.Pickup {
             if(Input.GetKeyDown(KeyCode.Escape)){if(inspecting)SetInspection(false);else motor.SetCursor(false);return;}
             if(Input.GetKeyDown(KeyCode.E)){if(inspecting)SetInspection(false);else if(RackDistance<2.65f)SetInspection(true);}
             if(inspecting){
-                motor.view.transform.SetPositionAndRotation(Vector3.Lerp(motor.view.transform.position,inspectionPose.position,1-Mathf.Exp(-10*Time.deltaTime)),Quaternion.Slerp(motor.view.transform.rotation,inspectionPose.rotation,1-Mathf.Exp(-10*Time.deltaTime)));
+                if(!motor.externalControl){
+                    float horizontal=LookAxis(KeyCode.D,KeyCode.RightArrow,KeyCode.A,KeyCode.LeftArrow);
+                    float vertical=LookAxis(KeyCode.S,KeyCode.DownArrow,KeyCode.W,KeyCode.UpArrow);
+                    if(horizontal!=0||vertical!=0)motor.Look(horizontal*35f*Time.deltaTime,vertical*25f*Time.deltaTime);
+                }
                 var point=new Vector2(Input.mousePosition.x/Screen.width*1600,900-Input.mousePosition.y/Screen.height*900);
                 bool overUI=point.y<126||point.y>734||point.x>1200;
                 PickupBagView hitBag=null;
@@ -33,6 +37,10 @@ namespace Foraging.Pickup {
                 if(point.y>130)motor.SetCursor(true);
             }
         }
+        static float LookAxis(KeyCode positive,KeyCode positiveArrow,KeyCode negative,KeyCode negativeArrow){
+            return (Input.GetKey(positive)||Input.GetKey(positiveArrow)?1:0)
+                -(Input.GetKey(negative)||Input.GetKey(negativeArrow)?1:0);
+        }
         public bool Select(Ray ray){
             if(!inspecting||!Physics.Raycast(ray,out var hit,6))return false;
             var bag=hit.collider.GetComponentInParent<PickupBagView>();if(!bag)return false;selected=bag;return true;
@@ -40,7 +48,7 @@ namespace Foraging.Pickup {
         public bool SetInspection(bool open){
             if(open&&RackDistance>=2.65f)return false;
             inspecting=open;motor.Suspend(open);hovered=null;
-            if(!open){selected=null;foreach(var bag in rack.GetComponentsInChildren<PickupBagView>())bag.ShowHighlight(false);motor.RestoreView();}
+            if(!open){selected=null;foreach(var bag in rack.GetComponentsInChildren<PickupBagView>())bag.ShowHighlight(false);}
             return true;
         }
         public void ReturnToMenu(){if(leaving)return;leaving=true;motor.Suspend(true);Input.ResetInputAxes();SceneManager.LoadScene(PickupDemoNavigation.MenuScene,LoadSceneMode.Single);}
@@ -62,7 +70,7 @@ namespace Foraging.Pickup {
             if(Button(new Rect(1372,48,174,49),"返回主菜单"))ReturnToMenu();
             Paper(new Rect(28,757,1544,116));
             if(inspecting){
-                GUI.Label(new Rect(52,773,1040,36),"A 架 · 鼠标悬停高亮，点击架上的外卖袋查看模型",label);
+                GUI.Label(new Rect(52,773,1040,36),"A 架 · WASD / 方向键转头，点击架上的外卖袋查看信息",label);
                 GUI.Label(new Rect(52,824,1040,30),"E / Esc 退出观察    ·    本阶段尚未开放挂载与拿取",small);
                 if(Button(new Rect(1290,791,255,51),"退出货架观察"))SetInspection(false);
                 Paper(new Rect(1220,156,352,342));

@@ -32,8 +32,13 @@ namespace Foraging {
             if(phase=="menu"){MenuUI();return;}
             if(phase=="opening"){OpeningUI();return;}
             if(phase=="settled"){SettlementUI();return;}
-            HUD();if(phone)PhoneUI();if(IsRack)RackUI();if(help)HelpUI();if(advert||classroom)AdUI();
-            if(Time.unscaledTime<noticeUntil&&!advert&&!classroom){Panel(new Rect(365,25,870,54),new Color(1,.97f,.9f,.95f));Text(new Rect(385,39,830,36),notice,small);}
+            var legacyMatrix=GUI.matrix;
+            GUI.matrix=Matrix4x4.Scale(Vector3.one*HudScale);
+            HUD();
+            if(phone)PhoneUI();
+            if(Time.unscaledTime<noticeUntil&&!advert&&!classroom&&!help)HudNotice();
+            GUI.matrix=legacyMatrix;
+            if(IsRack)RackUI();if(help)HelpUI();if(advert||classroom)AdUI();
         }
         void MenuUI() {
             Panel(new Rect(65,85,580,770));Text(new Rect(102,120,500,28),"MEIYUAN CAMPUS  /  UNITY 6 URP",small);
@@ -51,59 +56,10 @@ namespace Foraging {
         }
         void OpeningUI() {
             Panel(new Rect(38,35,420,110));Text(new Rect(62,55,370,32),"12:00  跨寝干饭互助群",heading);Text(new Rect(62,96,370,45),"老王：哥！炸鸡还在楼下，帮我带一下！",small);
-            Panel(new Rect(430,770,740,84));Text(new Rect(455,790,450,40),openingTime<4?"关掉电脑，手机催单响个不停…":openingTime<9?"出门，下楼，冲向午高峰。":"三色货架就在前面，取完餐记得送回绿色交餐窗。",small);
+            Panel(new Rect(430,770,740,84));Text(new Rect(455,790,450,40),openingTime<4?"手机响了，好友在群里发来催单。":openingTime<9?"按 Tab 打开手机，核对订单信息。":"去前面的三色货架取餐，再送回绿色交餐窗。",small);
             if(Button(new Rect(990,785,150,48),"跳过 / 空格"))StartPlaying();
-            float fade=Mathf.Max(0,1-Mathf.Abs(openingTime-4.0f)/.4f);if(fade>0)RectFill(new Rect(0,0,1600,900),new Color(.08f,.1f,.12f,fade));
-        }
-        void HUD() {
-            Panel(new Rect(24,22,310,128));Text(new Rect(44,34,270,35),$"午高峰  ·  第 {model.save.shiftIndex+1} 班",small);
-            int seconds=Mathf.CeilToInt(model.remaining);Text(new Rect(42,64,150,55),$"{seconds/60:00}:{seconds%60:00}",title);
-            Text(new Rect(194,72,130,40),$"风评 {model.reputation}/3",heading);
-            Text(new Rect(44,119,270,30),$"{(model.rain?"阵雨":"晴天")}  ·  {(model.act>=3?"下课双单":model.act>=2?"雨中抢餐":"热饭开场")}",small);
-            Panel(new Rect(1300,22,275,128));Text(new Rect(1320,40,240,34),$"送达 {model.delivered}  ·  连击 ×{model.combo}",label);Text(new Rect(1320,80,240,42),$"{model.score} 分     本班 ¥{model.cash}",heading);
-            Panel(new Rect(24,747,240,127));if(Button(new Rect(40,762,207,52),"Tab  跨寝好友群",phone))SetPhone(!phone);
-            Text(new Rect(42,830,205,30),$"体力  {Mathf.RoundToInt(model.stamina)}%",small);RectFill(new Rect(42,857,200,5),new Color(.82f,.82f,.78f));RectFill(new Rect(42,857,model.stamina*2,5),green);
-            Panel(new Rect(1120,760,455,115));Text(new Rect(1138,777,420,28),$"手上外卖  {model.held.Count} / 2",heading);
-            for(int i=0;i<model.held.Count;i++){var b=model.held[i];Text(new Rect(1138,814+i*24,425,27),$"{(b.hand==0?"左":"右")}手 · {b.displayTail} · {FingerName(b.fingerA)} + {FingerName(b.fingerB)}",small);}
-            if(model.held.Count==0)Text(new Rect(1138,818,420,40),"选手 → 选袋 → 提手 A → 提手 B",small);
-            if(!Modal) {
-                RectFill(new Rect(796,447,8,2),Color.white);RectFill(new Rect(799,444,2,8),Color.white);
-                int n=NearestRack();string hint=Vector3.Distance(player.position,racks[n].position)<4.2f?$"E  进入 {RushModel.RackNames[n]}":"Tab 查单  ·  找到对应货架";
-                var focus=FocusedActor();if(focus!=null)hint=$"鼠标左键 / E 喝止 · {ActorHint(focus)}";
-                Panel(new Rect(555,616,490,45),new Color(1,.97f,.91f,.82f));Text(new Rect(575,627,450,35),hint,small);
-                if(Cursor.lockState!=CursorLockMode.Locked)Text(new Rect(520,680,700,40),"单击画面继续环顾；H 切换鼠标锁定，Esc 释放。",small);
-            }
-            if(Button(new Rect(1488,173,87,37),"帮助",false,true,true)){help=true;Unlock();}
         }
         static string FingerName(int i)=>i<0?"未挂":new[]{"拇指","食指","中指","无名指","小指"}[Mathf.Clamp(i,0,4)];
-        void PhoneUI() {
-            Panel(new Rect(1070,173,480,566),new Color(.21f,.25f,.3f,.99f));Panel(new Rect(1082,185,456,542),new Color(.96f,.94f,.89f,1));
-            Text(new Rect(1103,201,300,27),"12:00  ·  梅园校园网",small);
-            if(Button(new Rect(1452,195,64,35),"收起",false,true,true))SetPhone(false);
-            if(phoneApp<0) {
-                Text(new Rect(1110,250,400,55),"今天也要好好吃饭",heading);
-                if(Button(new Rect(1105,330,407,78),"跨寝好友群\n查看催单与线索",true))EnterApp(0);
-                if(Button(new Rect(1105,426,195,108),"小黄外卖"))EnterApp(1);
-                if(Button(new Rect(1315,426,195,108),"小蓝外卖"))EnterApp(2);
-                Text(new Rect(1110,580,390,95),"查单时计时仍在继续。线索催单只给菜品与应用，要到对应应用找取餐信息。",small);
-            }else {
-                if(Button(new Rect(1100,244,70,35),"桌面",false,true,true)){phoneApp=-1;phoneOrder=-1;}
-                Text(new Rect(1190,245,320,40),phoneApp==0?"跨寝好友群":RushModel.AppNames[phoneApp-1],heading);
-                if(phoneApp==0) {
-                    float y=304;foreach(var o in model.orders) {Panel(new Rect(1102,y,409,170),Color.white);Text(new Rect(1117,y+12,380,30),RushModel.Senders[o.sender],heading);Text(new Rect(1117,y+49,377,113),model.Chat(o),label);y+=185;}
-                    Text(new Rect(1107,690,400,28),"五位发单人来自本寝与隔壁寝室。",small);
-                }else {
-                    var list=model.orders.Where(o=>o.app==phoneApp-1).ToArray();
-                    if(list.Length==0)Text(new Rect(1110,320,390,90),"这个应用暂无好友的待取订单。请确认群聊里的应用线索。",label);
-                    float y=305;foreach(var o in list) {
-                        var b=model.GetBag(o.bagId);bool expand=phoneOrder==o.id;
-                        if(Button(new Rect(1103,y,409,68),$"{RushModel.Senders[o.sender]} · {RushModel.Shops[b.food]}\n{RushModel.FoodNames[b.food]}",expand,true,true))phoneOrder=expand?-1:o.id;
-                        y+=78;
-                        if(expand){Panel(new Rect(1103,y,409,225),Color.white);Text(new Rect(1118,y+15,380,205),$"尾号 {b.tail}\n位置：{RushModel.RackNames[b.rack]} · {b.slot+1} 号位\n包装：{RushModel.PlatformNames[b.platform]}\n{RushModel.Stickers[b.sticker]}\n备注：{RushModel.Notes[b.note]}",label);y+=235;}
-                    }
-                }
-            }
-        }
         void RackUI() {
             hoverHand=-1;hoverBag=null;
             Panel(new Rect(24,172,304,555));Text(new Rect(45,192,270,45),RushModel.RackNames[currentRack],heading);
@@ -150,7 +106,7 @@ namespace Foraging {
         void HelpUI() {
             RectFill(new Rect(0,0,1600,900),new Color(.15f,.2f,.25f,.5f));Panel(new Rect(365,190,870,540));Text(new Rect(400,220,800,45),"热乎饭，不等人。",title);
             Text(new Rect(400,295,800,320),"1  Tab 打开手机，进入跨寝好友群。只有线索时，在指定外卖应用核对尾号、架位、袋色、贴纸和备注。\n\n2  靠近货架按 E，选左 / 右手，再选袋。提手 A 和 B 分别套在手指根部，挂齐后才算拿到，最多两袋。\n\n3  返回背后的绿色交餐区自动送达。Q 放回最近拿起的袋子。\n\n4  对准可疑目标用鼠标左键喝止。误认普通同学会扣风评。Shift 冲刺、空格跳跃；H 释放鼠标。",label);
-            if(Button(new Rect(402,648,795,53),"知道了，继续取餐",true)){help=false;if(!phone&&!IsRack&&!externalControl)Lock();}
+            if(Button(new Rect(402,648,795,53),"关闭操作帮助",true))CloseHelp();
         }
         void AdUI() {
             RectFill(new Rect(0,0,1600,900),new Color(.12f,.16f,.2f,.65f));Panel(new Rect(470,230,660,420));

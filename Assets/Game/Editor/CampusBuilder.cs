@@ -123,7 +123,7 @@ public static class CampusBuilder {
         Art.Label("宿舍交餐处",new Vector3(0,1.65f,9.53f),.22f,"#fff9e9",root);
         Art.Label("走进绿色区域，自动送达",new Vector3(0,1.27f,9.52f),.085f,"#fff9e9",root);
         Art.Box("Green delivery area",new Vector3(0,.055f,7.65f),new Vector3(4.7f,.018f,2.2f),"#b4cdb1",root);
-        // Visible corridor and stairs for the 13-second opening camera route.
+        // Visible corridor and stairs connecting the dormitory and courtyard.
         Art.Box("Upper corridor",new Vector3(2,3.95f,21),new Vector3(12,.15f,2),"#dfd3c0",root);
         for(int i=0;i<16;i++)Art.Box("Stair tread",new Vector3(5.5f,.125f+i*.25f,12.5f+i*.5f),new Vector3(1.8f,.25f,.5f),"#e0d5c5",root);
         Art.Box("Upper landing",new Vector3(5.5f,4,21),new Vector3(2,.15f,2),"#e0d5c5",root);

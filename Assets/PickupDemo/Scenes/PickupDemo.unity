@@ -10697,37 +10697,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 757546545}
   m_Mesh: {fileID: 4300000, guid: a3cf543008393f3428a88cb49d164669, type: 2}
---- !u!1 &775490881
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 775490882}
-  m_Layer: 0
-  m_Name: Safe rack inspection camera pose
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &775490882
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 775490881}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0.0570961, y: 0, z: 0, w: 0.9983687}
-  m_LocalPosition: {x: 0.7, y: 1.85, z: 0.45}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &777792663
 GameObject:
   m_ObjectHideFlags: 0
@@ -13793,7 +13762,6 @@ MonoBehaviour:
   font: {fileID: 12800000, guid: 9f927fb39d93c9042a2b6063bf58e78a, type: 3}
   motor: {fileID: 2046473881}
   rack: {fileID: 72801642}
-  inspectionPose: {fileID: 775490882}
 --- !u!4 &1035664090
 Transform:
   m_ObjectHideFlags: 0
@@ -30373,5 +30341,4 @@ SceneRoots:
   - {fileID: 18414074}
   - {fileID: 1265996125}
   - {fileID: 2046473882}
-  - {fileID: 775490882}
   - {fileID: 1035664090}

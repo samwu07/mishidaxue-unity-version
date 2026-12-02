@@ -6,16 +6,16 @@ Unity 6000.3.29f1 / URP 17.3.0 的 Windows 第一人称校园取餐游戏。以�
 
 ## 试玩
 
-双击 `启动觅食大学.cmd`，或运行 `Builds/Windows/ForagingUniversity.exe`。
+双击 `启动觅食大学.cmd` 或打开 `Builds/Windows/ForagingUniversity.exe` 运行正式版。
 
-分享时发送 `觅食大学-Unity-Windows.zip`；解压后运行 ForagingUniversity.exe，保留所有相邻 DLL 和数据目录。运行构建好的游戏不需要安装 Unity 或激活编辑器许可证。
+自由第三人称测试包在 `Builds/CharacterShadowV6/`。分享任一版本时请保留整个目录，其中包含 EXE、DLL 和数据目录。
 
-开始前选择简单、普通、离谱或逆天。13 秒开场可用空格或按钮跳过。控制交给玩家后才开始 90 秒计时。
+开始前选择简单、普通、离谱或逆天。13 秒开场在班次起点提示订单与取餐位置，可用空格或按钮跳过。控制交给玩家后才开始 90 秒计时。
 
 | 按键 | 功能 |
 | --- | --- |
 | WASD / 方向键 | 移动；货架模式中调整观察角度 |
-| 鼠标 | 环顾；鼠标释放后点击手机和货架界面 |
+| 鼠标 | 第一人称环顾；鼠标释放后点击手机和货架界面 |
 | Shift / 空格 | 冲刺 / 跳跃 |
 | E | 进入附近货架、退出货架，或喝止准星附近的目标 |
 | 鼠标左键 | 点击货架物件或手指，游玩时喝止目标 |
@@ -53,19 +53,19 @@ Unity 6000.3.29f1 / URP 17.3.0 的 Windows 第一人称校园取餐游戏。以�
 
 手机与货架中继续计时；帮助、广告和反诈课堂暂停有效计时。压力显示不影响移动数值。
 
-袋体用实际质量刚体、独立的两个手指根部锚点和双弹簧约束实现惯性；有角阻尼、世界碰撞和袋间碰撞。第一人称只显示实际持物的手；货架中可预览操作手。它是 Unity 物理的重实现，求解器不会与原 Web 逐帧一致。
+袋体用实际质量刚体、独立的两个手指根部锚点和双弹簧约束实现惯性；有角阻尼、世界碰撞和袋间碰撞。第一人称镜头固定在角色的双眼之间。手臂和持物跟随角色骨架，低头时可以看到衣服、双腿和脚。货架模式保留站位，用 WASD 或方向键转头。它是 Unity 物理的重实现，求解器不会与原 Web 逐帧一致。
 
 ## 场景与精度
 
 四人宿舍、走廊、楼梯间、大厅、梅园庭院、三色棚架、宿舍交餐口、绿化、座椅、自行车、公告栏与简化教学楼。四人宿舍沿用此前 913 个程序化物件；校园新增约 550 个室外与通道网格，采用相同的倒角、配色和材质尺度。
 
-URP Lit、ACES、轻度 Bloom、MSAA/SMAA、SSAO、软阴影、已烘焙 GI、阴影遮罩、反射探针与光照探针。人物、猫和手模也是程序化模型，使用同级建模精度。不是最初 AI 效果图级别的精细资产，也不声称使用了商业动漫模型。
+URP Lit、ACES、轻度 Bloom、MSAA/SMAA、SSAO、软阴影、已烘焙 GI、阴影遮罩、反射探针与光照探针。当前主角由 `Assets/CharacterRemaster/GeneratedV21/` 提供，穿鼠尾草绿圆领上衣、浅卡其直筒裤和灰蓝拼色运动鞋。第一人称眼位沿用 V20。
 
 本轮是 PC 键鼠版；原 Web 的移动端触控布局未移植。手机界面和广告卡片按新场景风格重绘，未逐像素复制旧 HTML/CSS。
 
 ## 工程、来源与检查
 
-- 主场景：`Assets/Game/Scenes/ForagingUniversity.unity`。
+- 当前主场景：`Assets/CharacterRemaster/Scenes/ForagingHero.unity`。
 - 模型、数值与状态：`Assets/Game/Scripts/RushModel.cs`。
 - 玩法与交互：`RushRuntime.cs`，中文界面 `RushUI.cs`。
 - 手模与双提手物理：`RushCarry.cs`；场上行为：`RushActors.cs`。
@@ -74,7 +74,6 @@ URP Lit、ACES、轻度 Bloom、MSAA/SMAA、SSAO、软阴影、已烘焙 GI、�
 - 规则断言：`Assets/Game/Editor/RushVerification.cs`；结果 `Verification/rules.txt`。
 - 原生端到端检查：`RushNativeVerification.cs`，结果 `Verification/native-verification.json`。
 - 原宿舍内容校验：`Verification/dorm-preservation.json`，使用 `python Tools/preserve_dorm.py --check` 验证。
-- 编译、场景烘焙和构建日志：`compile-rules.log`、`prepare.log`、`build.log`。
 
 在 Unity Hub 中添加本目录即可编辑。工作区编辑器位置为 `../tools/Unity-6000.3.29f1/Editor/Unity.exe`。
 
@@ -85,12 +84,12 @@ URP Lit、ACES、轻度 Bloom、MSAA/SMAA、SSAO、软阴影、已烘焙 GI、�
 .\Tools\run_unity.ps1 -Method CampusBuilder.Prepare -LogName prepare.log
 # 保留现有场景及烘焙，构建 Windows 版
 .\Tools\run_unity.ps1 -Method CampusBuilder.Build -LogName build.log
-# 原生窗口端到端检查、帧采集与视频编码
-.\Tools\record.ps1
 ```
 
-## 演示视频
+## 当前交付与维护
 
-`Recordings/ForagingUniversity-Unity.mp4` 为原生 Windows 玩家输出的实际帧缓冲采集，包含手机、货架、持物与结算 UI，48 秒、1600×900、24 fps，无音轨。
+- 自由第三人称仅在 Unity 编辑器和独立测试包中启用。进入班次后按 V 切换，鼠标转向，I/K 前后、J/L 左右、U/O 上下，右 Shift 加速，Home 回到角色身后。WASD 仍然移动角色。
+- 测试包用 OptionalViewBuild.Build 构建到 Builds/ThirdPersonReview/。测试结束后，删除 Assets/OptionalThirdPerson/ 和该测试包即可移除此功能。
 
-该演示由自动操作驱动：会移动到指定货架、展示选手与双提手挂载、实际走回交餐区，并触发抓贼和赶猫；末段为节省演示时间推进有效计时，以展示阵雨、双单和结算商店。它不是完整 90 秒人工通关纪录。验证存档写入独立测试文件，不污染正式试玩进度。
+- 当前影子比例的实拍见 Verification/HeadShadowV6/01-current.png。
+- V19 与 V20 的部分资源用于重新生成新版角色。项目源码由 Assets、Packages、ProjectSettings 及其元数据组成。
